@@ -7,11 +7,11 @@ It is a Russian tracked self-propelled missile launcher. Its NATO reporting name
 
 ### Current operators
 * Belarus: a number of 2S6
-* India: according to various data, from 20 to 92 2S6 units, as of 2012[33]
+* India: according to various data, from 20 to 92 2S6 units, as of 2012
 * Morocco: 12 complexes 2К22М as of 2012, according to Military Balance 2012, page 340
 * Myanmar
-* Russia: more than 250 complexes 2К22 as of 2012, according to Military Balance 2012, page 193. 21 Tunguska-M1s were delivered in 2012-2017.[34]
-* Syria: 6 2S6М1 units delivered in 2008[35][36]
+* Russia: more than 250 complexes 2К22 as of 2012, according to Military Balance 2012, page 193. 21 Tunguska-M1s were delivered in 2012-2017.
+* Syria: 6 2S6М1 units delivered in 2008
 * Ukraine: 70 2S6 units as of 2012, according to Military Balance 2012, page 166
 * Yemen: a number of 2S6М1, as of 2005.[37] According to Stockholm International Peace Research Institute neither supply nor licensed production of 2S6М1 in Yemen is made.
 

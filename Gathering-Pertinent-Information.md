@@ -29,6 +29,11 @@ It can transport missiles and elevate to the required angle and launch one or mo
 ## Transporter Erector Launcher and Radar (TELAR):
 It is similar to TEL but it also has a radar which makes it automomous and much more effective.
 
+# Mechanisms
+
+## Rocket launcher interface
+The mechanism can be understood by referring to this [file](https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf) [7]
+
 # Table of components:
 
 S. No. | Components or parts used| Mechanisms/Working principle
@@ -49,3 +54,4 @@ S. No. | Components or parts used| Mechanisms/Working principle
 4. https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png
 5. https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg
 6. https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg
+7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf

@@ -1,7 +1,31 @@
 ## Existing solutions to the given problem
 
-### 2K22 Tunguska
+### 2K22 Tunguska [1]
+![2K22 Tunguska](https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png)
 
-![2K22 Tunguska](https://en.wikipedia.org/wiki/File:2008_Moscow_Victory_Day_Parade_-_9K22_Tunguska.jpg)
+It is a Russian tracked self-propelled missile launcher. Its NATO reporting name is “Grison”. Its cost is $16 million. Its speed is about 65km/h. it is capable of carrying upto 4 crew members.
 
-It is a Russian tracked self-propelled missile launcher. Its NATO reporting name is “Grison”. Its cost is $16 million. Its speed is about 65km/h. it is capable of carrying upto 4 crew member.
+### Current operators
+* Belarus: a number of 2S6
+* India: according to various data, from 20 to 92 2S6 units, as of 2012[33]
+* Morocco: 12 complexes 2К22М as of 2012, according to Military Balance 2012, page 340
+* Myanmar
+* Russia: more than 250 complexes 2К22 as of 2012, according to Military Balance 2012, page 193. 21 Tunguska-M1s were delivered in 2012-2017.[34]
+* Syria: 6 2S6М1 units delivered in 2008[35][36]
+* Ukraine: 70 2S6 units as of 2012, according to Military Balance 2012, page 166
+* Yemen: a number of 2S6М1, as of 2005.[37] According to Stockholm International Peace Research Institute neither supply nor licensed production of 2S6М1 in Yemen is made.
+
+### MZKT-6922 [2]
+
+![MZKT-6922](https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg)
+
+It’s a transporter erector launcher, developed in Russia. It comes in various models: MZKT-7930 and MZKT-79221.
+
+## Transporter Erector Launcher [3]
+
+It can transport missiles and elevate to the required angle and launch one or more missiles.
+![German Patriot Launcher](https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg)
+# References
+1. https://en.wikipedia.org/wiki/2K22_Tunguska
+2. https://en.wikipedia.org/wiki/MZKT-6922
+3. https://en.wikipedia.org/wiki/Transporter_erector_launcher

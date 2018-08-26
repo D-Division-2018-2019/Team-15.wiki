@@ -1,7 +1,7 @@
 ## Existing solutions to the given problem
 
 ### 2K22 Tunguska [1]
-![2K22 Tunguska](https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png)
+![2K22 Tunguska](https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png) [4]
 
 It is a Russian tracked self-propelled missile launcher. Its NATO reporting name is “Grison”. Its cost is $16 million. Its speed is about 65km/h. it is capable of carrying upto 4 crew members.
 
@@ -27,9 +27,23 @@ It can transport missiles and elevate to the required angle and launch one or mo
 ![German Patriot Launcher](https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg)
 
 ## Transporter Erector Launcher and Radar (TELAR):
-It is similar to TEL but it also has a radar which makes it automomous and much more effective
+It is similar to TEL but it also has a radar which makes it automomous and much more effective.
+
+# Table of components:
+
+S. No. | Components or parts used| Mechanisms/Working principle
+-------|-------------------------|-----------------------------
+1|Wheels/Belts/Hybrid| Used for transportation
+2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile
+3|Passenger seats| Carry a few people for maintenance and other needs
+4|Turrets| Mount guns that may be needed for defence of the vehicle 
+5|Radar| Used to control the vehicle wirelessly
+6|Proximity sensors| Used to prevent collisions as it informs the user about obstacles ahead
+7|Infrared sensors| Used for night vision
+8|Camera| Gives live-feed and records missions for future refernce
 
 # References
 1. https://en.wikipedia.org/wiki/2K22_Tunguska
 2. https://en.wikipedia.org/wiki/MZKT-6922
 3. https://en.wikipedia.org/wiki/Transporter_erector_launcher
+4. https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png

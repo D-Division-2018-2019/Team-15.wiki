@@ -25,6 +25,10 @@ It’s a transporter erector launcher, developed in Russia. It comes in various 
 
 It can transport missiles and elevate to the required angle and launch one or more missiles.
 ![German Patriot Launcher](https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg)
+
+## Transporter Erector Launcher and Radar (TELAR):
+It is similar to TEL but it also has a radar which makes it automomous and much more effective
+
 # References
 1. https://en.wikipedia.org/wiki/2K22_Tunguska
 2. https://en.wikipedia.org/wiki/MZKT-6922

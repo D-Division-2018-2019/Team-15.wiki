@@ -34,6 +34,10 @@ It is similar to TEL but it also has a radar which makes it automomous and much 
 ## Rocket launcher interface
 The mechanism can be understood by referring to this [file](https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf) [7]
 
+## Launch Tube Antenna
+An antenna mounted within a missile launch tube which acts as a communican link between the launcher and the missile. The launch tube is made of fiberglass with a metallic conductor embedded therein to provide radio frequency radiation. The antenna is in the form of a helical conductor and provides radiation in the tube's axial direction. [8]
+For further reading, [read this file](https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf) [9]
+
 # Table of components:
 
 S. No. | Components or parts used| Mechanisms/Working principle
@@ -55,3 +59,5 @@ S. No. | Components or parts used| Mechanisms/Working principle
 5. https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg
 6. https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg
 7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
+8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
+9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf

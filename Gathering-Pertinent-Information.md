@@ -17,14 +17,14 @@ It is a Russian tracked self-propelled missile launcher. Its NATO reporting name
 
 ### MZKT-6922 [2]
 
-![MZKT-6922](https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg)
+![MZKT-6922](https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg) [5]
 
 It’s a transporter erector launcher, developed in Russia. It comes in various models: MZKT-7930 and MZKT-79221.
 
 ## Transporter Erector Launcher [3]
 
 It can transport missiles and elevate to the required angle and launch one or more missiles.
-![German Patriot Launcher](https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg)
+![German Patriot Launcher](https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg) [6]
 
 ## Transporter Erector Launcher and Radar (TELAR):
 It is similar to TEL but it also has a radar which makes it automomous and much more effective.
@@ -47,3 +47,5 @@ S. No. | Components or parts used| Mechanisms/Working principle
 2. https://en.wikipedia.org/wiki/MZKT-6922
 3. https://en.wikipedia.org/wiki/Transporter_erector_launcher
 4. https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png
+5. https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg
+6. https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg

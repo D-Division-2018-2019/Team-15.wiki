@@ -11,6 +11,10 @@ The advantages of a wirelessly controlled missile launcher are as follows:
 
 A similar type of machine can be used using this [link](https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/) [10]
 
+![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) [11]
+
+This rover uses an Arduino chip and can be controlled wirelessly.
+
 ## Existing solutions to the given problem
 
 ### 2K22 Tunguska [1]
@@ -73,3 +77,4 @@ S. No. | Components or parts used| Mechanisms/Working principle
 8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
 9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
 10. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
+11. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg

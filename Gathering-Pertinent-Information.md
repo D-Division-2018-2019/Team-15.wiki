@@ -9,9 +9,9 @@ The advantages of a wirelessly controlled missile launcher are as follows:
 
 # DIY Projects
 
-1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [10]
+1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [6]
 
-![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) [11]
+![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) [7]
 
 This rover uses an Arduino chip and can be controlled wirelessly.
 
@@ -24,7 +24,7 @@ This rover uses an Arduino chip and can be controlled wirelessly.
 # Mechanisms
 
 ## Rocket launcher interface
-The mechanism can be understood by referring to this [file](https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf) [7]
+The mechanism can be understood by referring to this [file](https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf) [3]
 
 ## Launch Tube Antenna
 An antenna mounted within a missile launch tube which acts as a communican link between the launcher and the missile. The launch tube is made of fiberglass with a metallic conductor embedded therein to provide radio frequency radiation. The antenna is in the form of a helical conductor and provides radiation in the tube's axial direction. [8]
@@ -46,9 +46,9 @@ S. No. | Components or parts used| Use
 
 1. https://www.youtube.com/watch?v=FLeVqeZHerE
 2. https://www.youtube.com/watch?v=P2BN2kDD0fI
-7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
+3. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
 8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
 9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
-10. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
-11. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
+6. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
+7. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
 8. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller

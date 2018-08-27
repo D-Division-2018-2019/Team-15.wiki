@@ -7,14 +7,17 @@ The advantages of a wirelessly controlled missile launcher are as follows:
 * It can launch missiles from anywhere
 * It can travel on any surface
 
-# Similar DIY Projects
+# DIY Projects
 
-A similar type of machine can be used using this [link](https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/) [10]
+1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [10]
 
 ![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) [11]
 
 This rover uses an Arduino chip and can be controlled wirelessly.
- 
+
+2. Military missile launcher made out of cardboard- https://www.youtube.com/watch?v=FLeVqeZHerE [1]
+
+3. Anti-aircraft missile launcher- https://www.youtube.com/watch?v=P2BN2kDD0fI [2]
 
 # Mechanisms
 
@@ -27,17 +30,20 @@ For further reading, [read this file](https://patentimages.storage.googleapis.co
 
 # Table of components:
 
-S. No. | Components or parts used| Mechanisms/Working principle
+S. No. | Components or parts used| Use
 -------|-------------------------|-----------------------------
 1|Wheels/Belts/Hybrid| Used for transportation
 2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile
-5|Radar| Used to control the vehicle wirelessly
+3|12000 mAH power bank| Provides battery backup
+4|Arduino uno chip| Controls the device
 6|Proximity sensors| Used to prevent collisions as it informs the user about obstacles ahead
 7|Infrared sensors| Used for night vision
-8|Camera| Gives live-feed and records missions for future refernce
+8|Camera| Gives live-feed
 
 # References
 
+1. https://www.youtube.com/watch?v=FLeVqeZHerE
+2. https://www.youtube.com/watch?v=P2BN2kDD0fI
 7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
 8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
 9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf

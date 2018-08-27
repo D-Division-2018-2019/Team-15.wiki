@@ -7,6 +7,10 @@ The advantages of a wirelessly controlled missile launcher are as follows:
 * It can launch missiles from anywhere
 * It can travel on any surface
 
+# Similar DIY Projects
+
+A similar type of machine can be used using this [link](https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/) [10]
+
 ## Existing solutions to the given problem
 
 ### 2K22 Tunguska [1]
@@ -53,8 +57,6 @@ S. No. | Components or parts used| Mechanisms/Working principle
 -------|-------------------------|-----------------------------
 1|Wheels/Belts/Hybrid| Used for transportation
 2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile
-3|Passenger seats| Carry a few people for maintenance and other needs
-4|Turrets| Mount guns that may be needed for defence of the vehicle 
 5|Radar| Used to control the vehicle wirelessly
 6|Proximity sensors| Used to prevent collisions as it informs the user about obstacles ahead
 7|Infrared sensors| Used for night vision
@@ -70,3 +72,4 @@ S. No. | Components or parts used| Mechanisms/Working principle
 7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
 8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
 9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
+10. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/

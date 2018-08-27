@@ -37,12 +37,7 @@ S. No. | Components or parts used| Mechanisms/Working principle
 8|Camera| Gives live-feed and records missions for future refernce
 
 # References
-1. https://en.wikipedia.org/wiki/2K22_Tunguska
-2. https://en.wikipedia.org/wiki/MZKT-6922
-3. https://en.wikipedia.org/wiki/Transporter_erector_launcher
-4. https://thaimilitaryandasianregion.files.wordpress.com/2016/09/4bbc5734f183.png
-5. https://upload.wikimedia.org/wikipedia/commons/b/b7/9A317E_-_Buk-M2E_-_MAKS-2011_%281%29.jpg
-6. https://upload.wikimedia.org/wikipedia/commons/8/8a/German_Patriot_missile_launcher.jpg
+
 7. https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
 8. https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
 9. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf

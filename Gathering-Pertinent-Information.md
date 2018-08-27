@@ -19,6 +19,8 @@ This rover uses an Arduino chip and can be controlled wirelessly.
 
 3. Anti-aircraft missile launcher- https://www.youtube.com/watch?v=P2BN2kDD0fI [2]
 
+4. Automatic missile launcher angle controller- https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller 
+
 # Mechanisms
 
 ## Rocket launcher interface

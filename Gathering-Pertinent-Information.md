@@ -61,22 +61,22 @@ For further reading, [read this file](https://patentimages.storage.googleapis.co
 # Table of components\parts: :wrench: 
 
 S. No. | Components or parts used| Mechanism| Links
--------|-------------------------|-----------------------------|..........
-1|Wheels/Belts/Hybrid| Rolling function of wheels and moving belts help in the motion of the launcher
-2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile
-3|12000 mAH power bank| Provides battery backup
+-------|-------------------------|-----------------------------|-----------
+1|Wheels/Belts/Hybrid| Rolling function of wheels and moving belts help in the motion of the launcher|
+2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile|
+3|12000 mAH power bank| Provides battery backup|
 4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ [10]
 6|Proximity sensors| It works by creating an electromagnetic field and detecting disturbances| https://en.wikipedia.org/wiki/Proximity_sensor [11] 
-9|Chassis| Holds the vehicle together
-11|Stepper motor| Used to adjust height
-12|Connecting wire| Connect the circuits to the relevant parts
-13|Arduino IDE| Used to program the Arduino chip
-14|Solder| To solder the wires and circuit elements
-15|LED screen| To display the angle while launching, and other relevant information
-16|Switches| To open and close the circuits
-17|Breadboard| For the controller pad
-18|DC motors| Used to control the wheels
-19|Transmitter and receiver| To wirelessly control the device
+9|Chassis| Holds the vehicle parts together|
+11|Stepper motor| Used to adjust height| It works on the principle of electromagnetism and moves in steps rather than moving continuously| http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [12]
+12|Connecting wire| Connect the circuits to the relevant parts|
+13|Arduino IDE| Used to program the Arduino chip| https://www.arduino.cc/en/Main/Software [13]
+14|Solder| Soldering is a process of joining metals or wires by using a metal of a low melting point |http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html [14]
+15|LED screen| LED screens are made by arranging a series of LED lights very closely|
+16|Switches| It controls the circuits by opening and closing the circuits when needed|
+17|Breadboard| It is a construction base on which connections can be made|
+18|DC motors| It works on the principle that current carrying conductors experience motion inside a magnetic field|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [15]
+19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules [16]
 
 # Market Solutions Available
 With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product. Moreover the products available in the market are quite expensive, very fragile and not easily usable.
@@ -96,3 +96,8 @@ With the Advent of modern technology there have been many miniature versions of 
 
 [10.] https://www.elprocus.com/arduino-basics-and-design/
 [11.] https://en.wikipedia.org/wiki/Proximity_sensor
+[12.] http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html
+[13.] https://www.arduino.cc/en/Main/Software
+[14.] http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html
+[15.] https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+[16.] https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules/

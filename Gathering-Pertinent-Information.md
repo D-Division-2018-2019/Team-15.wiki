@@ -68,6 +68,7 @@ S. No. | Components or parts used| Use
 13|Arduino IDE| Used to program the Arduino chip
 14|Solder| To solder the wires and circuit elements
 15|LED screen| To display the angle while launching, and other relevant information
+16|Switches| To open and close the circuits
 
 # Market Solutions Available
 With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product. Moreover the products available in the market are quite expensive, very fragile and not easily usable.

@@ -1,12 +1,6 @@
-Need statement: Missile launcher model
-
-Designers: Poornaditya Mishra(461), Siddharth Naik(417), Vikram (437), Shobhit (408)
-
-Clients: Neha Ma'am
-
-Users: Children
-
-# Questions
+Need statement : "Automatic missile launcher"
+Designers: Poornaditya, Siddharth, Vikram, Shobith.
+Client: Neha m# Questions
 S.No.| Questions| It helps to establish
 -----|----------|----------------------
 1.|Who will use the product? |Objectives
@@ -24,24 +18,6 @@ S.No.| Questions| It helps to establish
 13.|Will it be able to launch missile in all direction?|
 14.|what should be its shooting range?|
 15.|Will there be any lights and music?|
-
-Sl.no | Observation and from Lit.Survey | Requirements |
------ | ------------------------------- |  ------------ |
-
-# Clients objectives
-
-Sl.no | Objectives 
------ | ----------
-1.|The model should be stable|
-2.|It should not have sharp edges|
-3.|It should be shockproof|
-4.|It should be wireless controlled|
-5.|It should be easy to use|
-6.|It should be durable|
-
-# Priority-wise Comparison Chart
-
-# Ranking of objectives
 
 # Problem Definition
 Make a model of a missile launcher that can be operated easily by a child and can be controlled wirelessly. It should work for about 4 hours continuously and launch 4 missiles at once. It should move on any surface and launch small projectiles. It should also sense for any obstacle ahead and inform the user. It should have a camera and provide live feed to the user. It's cost should be under 4000 Rupees and its length and breadth should be about 15cm each.

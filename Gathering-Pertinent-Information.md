@@ -1,5 +1,5 @@
 # Introduction
-With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers. 
+With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers, which arouses children's interest in this field and they also want to have a model of a missile launcher.
 
 # Advantages :+1: 
 The advantages of a wirelessly controlled missile launcher are as follows:

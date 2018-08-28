@@ -27,6 +27,8 @@ This rover uses an Arduino chip and can be controlled wirelessly.
 
 4. Automatic missile launcher angle controller- https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller  [8]
 
+5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [10]
+
 # Circuit description:
 The circuit is built using micro controller AT89C52, stepper motor driver chip ULN2003, LCD and few additional components like push buttons, crystal, capacitors, resistors etc.
 
@@ -101,3 +103,4 @@ With the Advent of modern technology there have been many miniature versions of 
 6. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
 7. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
 8,9. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
+10. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher/

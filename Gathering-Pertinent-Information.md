@@ -33,7 +33,7 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 
 ·  A 12 MHz crystal is connected between crystal input terminals XTAL1 and XTAL2 to provide basic clock signal to micro controller for all its internal operation. Two 33 pF capacitors are connected with crystal as shown for biasing and stability
 
-## Circuit operation of angle controller [9]
+## Circuit operation of angle controller
 
 ·   When the circuit power is switched ON, the stepper motor is at rest. This missile (mounted to the shaft of motor) position is marked as 0o or reference. 
 
@@ -47,7 +47,7 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 
 ·  Motor stops rotating when micro controller stops applying pulses and it reaches the desired angle.
 
-5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [10]
+5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [9]
 
 # Mechanisms
 
@@ -93,5 +93,6 @@ With the Advent of modern technology there have been many miniature versions of 
 5. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
 6. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
 7. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
-8,9. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
-10. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher
+
+8. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
+9. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher

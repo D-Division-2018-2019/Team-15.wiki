@@ -56,6 +56,11 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 7. Automatic missile launcher with UDM radar- https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar [19]
 This model automatically launches missiles as soon as it detects any object in its range. It uses radar to detect objects
 
+8. how to make coca cola spy gun - https://www.youtube.com/watch?v=1FeMYcCk_t8 [20]
+  In this video a gun is made which uses launching mechanism to shoot the projectiles.
+
+9. Making an iron man missile launcher - https://www.youtube.com/watch?v=GabCkxm9_FE&t=1s [21]
+  In this video a handheld missile launcher is made using spring mechanism.
 # Mechanisms
 
 ## Rocket launcher interface
@@ -111,3 +116,5 @@ With the Advent of modern technology there have been many miniature versions of 
 [17] https://www.instructables.com/id/100-Yard-Paper-Rocket-Launcher/
 [18] https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg
 [19] https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
+[20] https://www.youtube.com/watch?v=1FeMYcCk_t8
+[21] https://www.youtube.com/watch?v=GabCkxm9_FE&t=1s

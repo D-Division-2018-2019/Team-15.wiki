@@ -7,7 +7,7 @@ The advantages of a wirelessly controlled missile launcher are as follows:
 * It can launch missiles from anywhere
 * It can travel on any surface
 
-# DIY Projects
+# DIY Projects :robot: 
 
 1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [6]
 
@@ -30,7 +30,7 @@ The mechanism can be understood by referring to this [file](https://patentimages
 An antenna mounted within a missile launch tube which acts as a communican link between the launcher and the missile. The launch tube is made of fiberglass with a metallic conductor embedded therein to provide radio frequency radiation. The antenna is in the form of a helical conductor and provides radiation in the tube's axial direction. [8]
 For further reading, [read this file](https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf) [9]
 
-# Table of components:
+# Table of components: :wrench: 
 
 S. No. | Components or parts used| Use
 -------|-------------------------|-----------------------------
@@ -45,7 +45,7 @@ S. No. | Components or parts used| Use
 # Market Solutions Available
 With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product.
 
-# References
+# References :books: 
 
 1. https://www.youtube.com/watch?v=FLeVqeZHerE
 2. https://www.youtube.com/watch?v=P2BN2kDD0fI

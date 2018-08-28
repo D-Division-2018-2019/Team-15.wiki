@@ -60,17 +60,14 @@ For further reading, [read this file](https://patentimages.storage.googleapis.co
 
 # Table of components\parts: :wrench: 
 
-S. No. | Components or parts used| Use
--------|-------------------------|-----------------------------
-1|Wheels/Belts/Hybrid| Used for transportation
+S. No. | Components or parts used| Mechanism| Links
+-------|-------------------------|-----------------------------|..........
+1|Wheels/Belts/Hybrid| Rolling function of wheels and moving belts help in the motion of the launcher
 2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile
 3|12000 mAH power bank| Provides battery backup
-4|Arduino uno chip| Controls the device
-6|Proximity sensors| Used to prevent collisions as it informs the user about obstacles ahead
-7|Infrared sensors| Used for night vision
-8|Camera| Gives live-feed
+4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ [10]
+6|Proximity sensors| It works by creating an electromagnetic field and detecting disturbances| https://en.wikipedia.org/wiki/Proximity_sensor [11] 
 9|Chassis| Holds the vehicle together
-10|Angle controller| Controls the launching angle
 11|Stepper motor| Used to adjust height
 12|Connecting wire| Connect the circuits to the relevant parts
 13|Arduino IDE| Used to program the Arduino chip
@@ -96,3 +93,5 @@ With the Advent of modern technology there have been many miniature versions of 
 
 8. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
 9. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher
+[10.] https://www.elprocus.com/arduino-basics-and-design/
+[11.] https://en.wikipedia.org/wiki/Proximity_sensor

@@ -5,7 +5,9 @@ With the advancement of science and technology, standards of war have also advan
 
 1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [6]
 
-![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) [7]
+![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) 
+
+Fig.1- Remote Controlled Robot [7]
 
 This rover uses an Arduino chip and can be controlled wirelessly.
 
@@ -50,7 +52,9 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [9]
 
 6. Paper rocket launcher- https://www.instructables.com/id/100-Yard-Paper-Rocket-Launcher [17]
-![Paper rocket launcher](https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg) [18]
+![Paper rocket launcher](https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg) 
+
+Fig.2- Paper Rocket Launcher [18]
 
  Here a paper rocket is made which is launched by using compressed air. It uses valves and batteries.
 
@@ -71,11 +75,13 @@ In this video a missile launcher is made which works on the principle of pistons
 
 12. Bluetooth controlled robot with wireless spy camera- https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer [24]
 
-![Bluetooth robot](https://cdn.instructables.com/FEU/OTB6/IPJZO92S/FEUOTB6IPJZO92S.LARGE.jpg) [25]
+![Bluetooth robot](https://cdn.instructables.com/FEU/OTB6/IPJZO92S/FEUOTB6IPJZO92S.LARGE.jpg)
+Fig.3- A Robot Controlled Wirelessly via Bluetooth [25]
 
 In this project a robot is made which works wirelessly on Bluetooth and gives live feed through cameras.
 
-![Schematics](https://cdn.instructables.com/F30/PDUU/IPK1Q37H/F30PDUUIPK1Q37H.LARGE.jpg) [26]
+![Schematics](https://cdn.instructables.com/F30/PDUU/IPK1Q37H/F30PDUUIPK1Q37H.LARGE.jpg) 
+Fig.4- Schematics of the above mentioned robot  [26]
 
 ### Schematics
 As shown in the figure,we have connected two Dc Motors in parallel combination for turning the robot. For turning to right. left side Motors will be on and for turning left. right side motors will be on.
@@ -88,13 +94,15 @@ as shown in figure for running Dc Motors supply external 12v power supply.
 for arduino you can use regulated 5v 
 
 13. Model rocket launcher controller- https://www.instructables.com/id/Model-Rocket-Launch-Controller/ [27]
-![missile launcher controller](https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg) [28]
+![missile launcher controller](https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg)
+Fig.5- A Controller for a Missile Launcher [28]
 
 In this project a controller is made for a miniature missile launcher.
 
 14. Use a wireless keyboard to control a missile launcher- http://www.raspberry-pi-geek.com/Archive/2016/15/Use-a-wireless-keyboard-to-control-a-mobile-missile-launcher [29]
 
-![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png) [30]
+![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png)
+Fig.6- Missile Launcher which can be controlled using a keyboard [30]
 
 In this project a controller is made to control the missile launcher. Raspberry pi is used to control its working.
 

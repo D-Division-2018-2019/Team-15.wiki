@@ -1,11 +1,17 @@
 # Introduction
 With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers. 
+
+# Advantages
 The advantages of a wirelessly controlled missile launcher are as follows:
-* It does not need a driver
-* It can work without fatigue
-* It can work at night also
+* It can be controlled wirelessly
+* It can be used for a long period of time
+* It can be used at night also
 * It can launch missiles from anywhere
-* It can travel on any surface
+* It can move on any surface
+* It can be used to teach children about the working of missile launchers
+* It can be used as a prototype to demonstrate a real life missile launcher
+* It's battery can be easily recharged
+* It can be used easily by small children
 
 # DIY Projects :robot: 
 

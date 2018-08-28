@@ -153,6 +153,14 @@ S.No. | Component | Price | Links
 2| Power bank | 799 | https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Black/dp/B077RV8CCY/ref=sr_1_4?s=electronics&ie=UTF8&qid=1535460124&sr=1-4&keywords=power+bank
 3| Arduino uno | 355 | https://www.amazon.in/CentIoT-Arduino-UNO-R3-SMD/dp/B01N0XBX0Q/ref=sr_1_2_sspa?ie=UTF8&qid=1535459946&sr=8-2-spons&keywords=arduino+uno&psc=1
 4| Proximity sensor module for Arduino | 140 | https://www.amazon.in/OLatus-Infrared-Proximity-Obstacle-Detecting/dp/B072F761CR/ref=sr_1_2_sspa?ie=UTF8&qid=1535459980&sr=8-2-spons&keywords=proximity+sensor&psc=1
+5| Arduino IDE| Free | https://www.arduino.cc/en/Main/Software
+6| LCD display | 120 | https://www.amazon.in/Silicon-TechnoLabs-Alphanumeric-Display-JHD162A/dp/B00XT53RI0/ref=sr_1_2?ie=UTF8&qid=1535473437&sr=8-2&keywords=16+2+lcd+display+module+for+arduino
+7| Joystick | 129 | https://www.amazon.in/Tinxy-Dual-axis-Joystick-Arduino-Raspberry/dp/B079TLX6DQ/ref=sr_1_1_sspa?ie=UTF8&qid=1535473640&sr=8-1-spons&keywords=arduino+joystick&psc=1
+8| Breadboard | 78 | https://www.amazon.in/Generic-Elementz-Solderless-Piecesb-Circuit/dp/B00MC1CCZQ/ref=sr_1_4?s=industrial&ie=UTF8&qid=1535473733&sr=1-4&keywords=breadboard
+9| RF Module | 350 | https://www.amazon.in/Roinco-Module-434-MHz-Transmitter-receiver/dp/B0784RZDCD/ref=sr_1_1_sspa?ie=UTF8&qid=1535473818&sr=8-1-spons&keywords=rf+module&psc=1
+10| Miscellaneous | 1000 |
+
+#### Total Cost = 3266
 
 # References :books: 
 

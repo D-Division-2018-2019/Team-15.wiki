@@ -1,6 +1,11 @@
 # Introduction
 With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers, which arouses children's interest in this field and they also want to have a model of a missile launcher. It also helps as a visual aid to teach school and college students.
 
+# Existing solutions to the given problem
+
+There are various types of products sold in the market but they are not suitable for small children. They are made out of cheap plastic, which is not eco-friendly and gets broken easily, consequently it gives rise to sharp edges which may hurt the child. They don't have option to launch many missiles at once and their carrying capacity is also very less. They do not provide many features and have a very less controllable region. It doesn't have a proper battery and it gets drained very quickly. There is also no option to charge the battery, thus playing with the toy becomes very difficult after a few uses. The projectiles are also very dangerous for the children as hey are too small and can choke anyone. These toys are not very durable.
+
+
 # DIY Projects :robot: 
 
 1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [6]

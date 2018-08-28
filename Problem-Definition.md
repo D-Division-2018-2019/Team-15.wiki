@@ -25,7 +25,7 @@ S.No.| Questions| It helps to establish
 14.|what should be its shooting range?|
 15.|Will there be any lights and music?|
 
-Observation and from Lit.Survey | Requirements |
+Sl.no | Observation and from Lit.Survey | Requirements |
 ------------------------------- |  ------------ |
 
 # Problem Definition

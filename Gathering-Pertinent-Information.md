@@ -130,7 +130,17 @@ S. No. | Components or parts used| Mechanism| Links
 19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules [16]
 
 # Market Solutions Available
-With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product. Moreover the products available in the market are quite expensive, very fragile and not easily usable.
+The solutions available in market right now are as follows:
+
+1. https://www.amazon.in/Toxso-Model-Launcher-Tactical-Missile/dp/B011DXZT0S/ref=sr_1_8?ie=UTF8&qid=1535458450&sr=8-8&keywords=missile+launcher  [32]
+
+2. https://www.amazon.in/Ebigvalue-2-4Ghz-Military-Missile-Launcher/dp/B075XDV7QD/ref=sr_1_31?ie=UTF8&qid=1535458563&sr=8-31&keywords=missile+launcher  [33]
+
+3. https://www.amazon.com/Marky-Sparky-Missile-Launcher-Shoots/dp/B07DKFM3P9/ref=sr_1_6?s=toys-and-games&ie=UTF8&qid=1535458854&sr=1-6&keywords=missile+launcher&dpID=41IHT73557L&preST=_SY300_QL70_&dpSrc=srch [34]
+
+4. https://www.amazon.com/Nerf-N-Strike-Thunderblast-Discontinued-manufacturer/dp/B00TDP7R5E/ref=sr_1_8?s=toys-and-games&ie=UTF8&qid=1535458887&sr=1-8&keywords=missile+launcher&dpID=51%252B6pm7AvfL&preST=_SX300_QL70_&dpSrc=srch  [35]
+
+5. https://www.alibaba.com/product-detail/Plastic-Missile-Model-Kit-1-72_60736913179.html?spm=a2700.7724857.normalList.81.259f24b2JqJF2L [36]
 
 # References :books: 
 
@@ -195,3 +205,13 @@ With the Advent of modern technology there have been many miniature versions of 
 [30] http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png
 
 [31] https://www.electroschematics.com/9983/model-rocket-launch-controller/
+
+[32] https://www.amazon.in/Toxso-Model-Launcher-Tactical-Missile/dp/B011DXZT0S/ref=sr_1_8?ie=UTF8&qid=1535458450&sr=8-8&keywords=missile+launcher
+
+[33] https://www.amazon.in/Ebigvalue-2-4Ghz-Military-Missile-Launcher/dp/B075XDV7QD/ref=sr_1_31?ie=UTF8&qid=1535458563&sr=8-31&keywords=missile+launcher
+
+[34] https://www.amazon.com/Marky-Sparky-Missile-Launcher-Shoots/dp/B07DKFM3P9/ref=sr_1_6?s=toys-and-games&ie=UTF8&qid=1535458854&sr=1-6&keywords=missile+launcher&dpID=41IHT73557L&preST=_SY300_QL70_&dpSrc=srch
+
+[35]  https://www.amazon.com/Nerf-N-Strike-Thunderblast-Discontinued-manufacturer/dp/B00TDP7R5E/ref=sr_1_8?s=toys-and-games&ie=UTF8&qid=1535458887&sr=1-8&keywords=missile+launcher&dpID=51%252B6pm7AvfL&preST=_SX300_QL70_&dpSrc=srch
+
+[36] https://www.alibaba.com/product-detail/Plastic-Missile-Model-Kit-1-72_60736913179.html?spm=a2700.7724857.normalList.81.259f24b2JqJF2L

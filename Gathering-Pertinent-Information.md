@@ -49,6 +49,13 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 
 5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [9]
 
+6. Paper rocket launcher- https://www.instructables.com/id/100-Yard-Paper-Rocket-Launcher [17]
+![Paper rocket launcher](https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg) [18]
+ Here a paper rocket is made which is launched by using compressed air. It uses valves and batteries.
+
+7. Automatic missile launcher with UDM radar- https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar [19]
+This model automatically launches missiles as soon as it detects any object in its range. It uses radar to detect objects
+
 # Mechanisms
 
 ## Rocket launcher interface
@@ -83,21 +90,24 @@ With the Advent of modern technology there have been many miniature versions of 
 
 # References :books: 
 
-[1.] https://www.youtube.com/watch?v=FLeVqeZHerE
-[2.] https://www.youtube.com/watch?v=P2BN2kDD0fI
-[3.] https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
-[4.] https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
-[5.] https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
-[6.] https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
-[7.] https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
+[1] https://www.youtube.com/watch?v=FLeVqeZHerE
+[2] https://www.youtube.com/watch?v=P2BN2kDD0fI
+[3] https://patentimages.storage.googleapis.com/71/92/26/50672b007515a9/USH405.pdf
+[4] https://patents.google.com/patent/US4137819A/en?q=missile+launcher&assignee=The+United+States+Of+America+As+Represented+By+The+Secretary+Of+The+Army
+[5] https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
+[6] https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
+[7] https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
 
-[8.] https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
-[9.] https://www.instructables.com/id/Make-a-Mini-Missile-Launcher
+[8] https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
+[9] https://www.instructables.com/id/Make-a-Mini-Missile-Launcher
 
-[10.] https://www.elprocus.com/arduino-basics-and-design/
-[11.] https://en.wikipedia.org/wiki/Proximity_sensor
-[12.] http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html
-[13.] https://www.arduino.cc/en/Main/Software
-[14.] http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html
-[15.] https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
-[16.] https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules/
+[10] https://www.elprocus.com/arduino-basics-and-design/
+[11] https://en.wikipedia.org/wiki/Proximity_sensor
+[12] http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html
+[13] https://www.arduino.cc/en/Main/Software
+[14] http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html
+[15] https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+[16] https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules/
+[17] https://www.instructables.com/id/100-Yard-Paper-Rocket-Launcher/
+[18] https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg
+[19] https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar

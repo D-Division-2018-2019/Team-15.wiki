@@ -1,7 +1,7 @@
 # Introduction
 With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers. 
 
-# Advantages
+# Advantages :+1: 
 The advantages of a wirelessly controlled missile launcher are as follows:
 * It can be controlled wirelessly
 * It can be used for a long period of time

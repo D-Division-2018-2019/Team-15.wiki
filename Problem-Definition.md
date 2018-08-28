@@ -62,4 +62,15 @@ Wireless control|1|0|1|1|----------|3
 5) Durability.
 
 # Problem Definition version 1.1
-Make a miniature model of a missile launcher, which can be controlled wirelessly. It should be safe enough to be used by children below the age of 10 years. It shouldnt have any sharp edges and should be shockproof. It should be controlled wirelessly and should be easy to use. It should be stable and durable.  
+Make a miniature model of a missile launcher, which can be controlled wirelessly. It should be safe enough to be used by children below the age of 10 years. It shouldn't have any sharp edges and should be shockproof. It should be controlled wirelessly and should be easy to use. It should be stable and durable.  
+
+# Identify constraints
+1) Price should be less than ₹4000.
+2) It should work for minimum of 4 hours.
+3) The projectile should travel a distance of 100 cm when launched.
+4) The device should be controllable within a range of 5 m.
+
+# Problem definition version 1.2
+ Make a miniature model of a missile launcher, which can be controlled wirelessly. It should be safe enough to be used by 
+ children below the age of 10 years. It shouldn't have any sharp edges and should be shockproof. It should be controlled 
+ wirelessly and should be easy to use. It should be stable and durable. Its total cost should be less than ₹4000. It should work for a minimum of 4 hours. The projectile should travel a distance of 100 cm  when launched. The device should work within a range of 5 m from the controller.

@@ -18,7 +18,7 @@ A stationary missile launcher is made in DIY video, using a wood block as its ba
 
 4. Automatic missile launcher angle controller- https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller  [8]
 
-## Circuit description:
+#### Circuit description:
 The circuit is built using micro controller AT89C52, stepper motor driver chip ULN2003, LCD and few additional components like push buttons, crystal, capacitors, resistors etc.
 
 ·  Three push buttons are connected to port P1 pins P1.0 to P1.2 as shown. When push button is pressed, the pin is connected to ground so it will get logic 0 input when switch is pressed
@@ -33,7 +33,7 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 
 ·  A 12 MHz crystal is connected between crystal input terminals XTAL1 and XTAL2 to provide basic clock signal to micro controller for all its internal operation. Two 33 pF capacitors are connected with crystal as shown for biasing and stability
 
-## Circuit operation of angle controller
+#### Circuit operation of angle controller
 
 ·   When the circuit power is switched ON, the stepper motor is at rest. This missile (mounted to the shaft of motor) position is marked as 0o or reference. 
 

@@ -90,6 +90,8 @@ for arduino you can use regulated 5v
 13. Model rocket launcher controller- https://www.instructables.com/id/Model-Rocket-Launch-Controller/ [27]
 ![missile launcher controller](https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg) [28]
 
+In this project a controller is made for a miniature missile launcher.
+
 14. Use a wireless keyboard to control a missile launcher- http://www.raspberry-pi-geek.com/Archive/2016/15/Use-a-wireless-keyboard-to-control-a-mobile-missile-launcher [29]
 
 ![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png) [30]

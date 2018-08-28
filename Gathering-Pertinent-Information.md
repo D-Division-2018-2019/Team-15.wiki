@@ -61,7 +61,7 @@ For further reading, [read this file](https://patentimages.storage.googleapis.co
 # Table of components\parts: :wrench: 
 
 S. No. | Components or parts used| Mechanism| Links
--------|-------------------------|-----------------------------|-----------
+-------|-------------------------|--------------------------------------|-----------
 1|Wheels/Belts/Hybrid| Rolling function of wheels and moving belts help in the motion of the launcher|
 2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile|
 3|12000 mAH power bank| Provides battery backup|

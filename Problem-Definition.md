@@ -40,8 +40,20 @@ Sl.no | Objectives
 6.|It should be durable|
 
 # Priority-wise Comparison Chart
+--| Stability | Safe | Durability | Easy to use |Wireless control| Total 
+--|-----------|------|------------|-------------|----------------|-------
+Stability |----------|0|1|0|0|1      
+Safe|1|----------|1|1|1|4
+Durability|0|0|---------|0|0|0|0
+Easy to use|1|0|1|---------|0|2
+Wireless control|1|0|1|1|----------|3 
 
 # Ranking of objectives
+1) Safety.
+2) Wireless control.
+3) Easy to use.
+4) Stability.
+5) Durability.
 
 # Problem Definition
 Make a model of a missile launcher that can be operated easily by a child and can be controlled wirelessly. It should work for about 4 hours continuously and launch 4 missiles at once. It should move on any surface and launch small projectiles. It should also sense for any obstacle ahead and inform the user. It should have a camera and provide live feed to the user. It's cost should be under 4000 Rupees and its length and breadth should be about 15cm each.

@@ -118,7 +118,7 @@ S. No. | Components or parts used| Mechanism| Links
 -------|-------------------------|--------------------------------------|-----------
 1|Wheels/Belts/Hybrid| Rolling function of wheels and moving belts help in the motion of the launcher|
 2|Retractable side support| Absorb recoil and keep the vehicle stable after launching the missile|
-3|12000 mAH power bank| Provides battery backup|
+3|10000 mAH power bank| Provides battery backup|
 4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ [10]
 6|Proximity sensors| It works by creating an electromagnetic field and detecting disturbances| https://en.wikipedia.org/wiki/Proximity_sensor [11] 
 9|Chassis| Holds the vehicle parts together|
@@ -144,6 +144,15 @@ The solutions available in market right now are as follows:
 4. https://www.amazon.com/Nerf-N-Strike-Thunderblast-Discontinued-manufacturer/dp/B00TDP7R5E/ref=sr_1_8?s=toys-and-games&ie=UTF8&qid=1535458887&sr=1-8&keywords=missile+launcher&dpID=51%252B6pm7AvfL&preST=_SX300_QL70_&dpSrc=srch  [35]
 
 5. https://www.alibaba.com/product-detail/Plastic-Missile-Model-Kit-1-72_60736913179.html?spm=a2700.7724857.normalList.81.259f24b2JqJF2L [36]
+
+
+# Cost 💰 
+S.No. | Component | Price | Links
+------|-----------|-------|-----
+1| Wheels | 295 | https://www.amazon.in/Roinco-Rubber-Robotics-Vehicles-65mmX30mm/dp/B077SPD8XH/ref=sr_1_2_sspa?ie=UTF8&qid=1535460152&sr=8-2-spons&keywords=wheel&psc=1
+2| Power bank | 799 | https://www.amazon.in/Mi-10000mAH-Li-Polymer-Power-Black/dp/B077RV8CCY/ref=sr_1_4?s=electronics&ie=UTF8&qid=1535460124&sr=1-4&keywords=power+bank
+3| Arduino uno | 355 | https://www.amazon.in/CentIoT-Arduino-UNO-R3-SMD/dp/B01N0XBX0Q/ref=sr_1_2_sspa?ie=UTF8&qid=1535459946&sr=8-2-spons&keywords=arduino+uno&psc=1
+4| Proximity sensor module for Arduino | 140 | https://www.amazon.in/OLatus-Infrared-Proximity-Obstacle-Detecting/dp/B072F761CR/ref=sr_1_2_sspa?ie=UTF8&qid=1535459980&sr=8-2-spons&keywords=proximity+sensor&psc=1
 
 # References :books: 
 

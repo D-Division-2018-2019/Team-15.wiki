@@ -61,6 +61,10 @@ This model automatically launches missiles as soon as it detects any object in i
 
 9. Making an iron man missile launcher - https://www.youtube.com/watch?v=GabCkxm9_FE&t=1s [21]
   In this video a handheld missile launcher is made using spring mechanism.
+
+10. Making a water rocket launcher- https://makezine.com/projects/water-rocket-launcher [22]
+Here, a water powered rocket is made from household items. 
+
 # Mechanisms
 
 ## Rocket launcher interface
@@ -118,3 +122,4 @@ With the Advent of modern technology there have been many miniature versions of 
 [19] https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 [20] https://www.youtube.com/watch?v=1FeMYcCk_t8
 [21] https://www.youtube.com/watch?v=GabCkxm9_FE&t=1s
+[22] https://makezine.com/projects/water-rocket-launcher

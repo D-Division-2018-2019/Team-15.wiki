@@ -25,7 +25,10 @@ S.No.| Questions| It helps to establish
 14.|what should be its shooting range?|
 15.|Will there be any lights and music?|
 
-S.no. | Observation and from Lit.Survey | Requirements |
+
+# Observations after a basic survey
+
+S.no. | Observation and from lit. survey | Requirements |
 ----- | ------------------------------- |  ------------ |
 1| Based on the tendency of children to handle their toys roughly | The toy should be durable
 2| As it is carrying some weight on its top | It should be stable

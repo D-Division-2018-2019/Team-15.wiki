@@ -1,8 +1,6 @@
 # Introduction
 With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers, which arouses children's interest in this field and they also want to have a model of a missile launcher. It also helps as a visual aid to teach school and college students.
 
-![A model missile launcher](https://goo.gl/images/YT68RE) [11]
-
 # Advantages :+1: 
 The advantages of a wirelessly controlled missile launcher are as follows:
 * It can be controlled wirelessly
@@ -105,5 +103,4 @@ With the Advent of modern technology there have been many miniature versions of 
 6. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
 7. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
 8,9. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
-10. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher/
-11. https://goo.gl/images/YT68RE
+10. https://www.instructables.com/id/Make-a-Mini-Missile-Launcher

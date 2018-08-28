@@ -2,4 +2,4 @@
 
 ## Missile Launcher
 
-Indian army is looking forward for an autonomous missile launcher tanker. The tanker should be all terrain movable, wireless controlled and is supposed to launch at least 4 missiles continuously.
+Make a model of a missile launcher tanker. it should be able to move anywhere and can be controlled wirelessly. It should launch at least 4 projectiles continuously. It should be easyily usable by children.

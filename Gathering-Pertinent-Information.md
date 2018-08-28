@@ -10,7 +10,7 @@ With the advancement of science and technology, standards of war have also advan
 This rover uses an Arduino chip and can be controlled wirelessly.
 
 2. Military missile launcher made out of cardboard- https://www.youtube.com/watch?v=FLeVqeZHerE [1]
-In this video a missile launcher is made out of cardboard pieces.
+In this video a missile launcher is made out of cardboard pieces. This model is in the shape of a truck and can launch several missiles.
 
 3. Anti-aircraft missile launcher- https://www.youtube.com/watch?v=P2BN2kDD0fI [2]
 A stationary missile launcher is made in DIY video, using a wood block as its base. It works on 2.4 GHz 3 channels wireless module.

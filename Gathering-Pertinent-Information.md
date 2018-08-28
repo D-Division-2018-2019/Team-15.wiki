@@ -1,18 +1,6 @@
 # Introduction
 With the advancement of science and technology, standards of war have also advanced. All countries have their own missiles and consequently they have missile launchers, which arouses children's interest in this field and they also want to have a model of a missile launcher. It also helps as a visual aid to teach school and college students.
 
-# Advantages :+1: 
-The advantages of a wirelessly controlled missile launcher are as follows:
-* It can be controlled wirelessly
-* It can be used for a long period of time
-* It can be used at night also
-* It can launch missiles from anywhere
-* It can move on any surface
-* It can be used to teach children about the working of missile launchers
-* It can be used as a prototype to demonstrate a real life missile launcher
-* It's battery can be easily recharged
-* It can be used easily by small children
-
 # DIY Projects :robot: 
 
 1. Wirelessly controlled robot- https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo [6]
@@ -27,9 +15,7 @@ This rover uses an Arduino chip and can be controlled wirelessly.
 
 4. Automatic missile launcher angle controller- https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller  [8]
 
-5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [10]
-
-# Circuit description:
+## Circuit description:
 The circuit is built using micro controller AT89C52, stepper motor driver chip ULN2003, LCD and few additional components like push buttons, crystal, capacitors, resistors etc.
 
 ·  Three push buttons are connected to port P1 pins P1.0 to P1.2 as shown. When push button is pressed, the pin is connected to ground so it will get logic 0 input when switch is pressed
@@ -44,7 +30,7 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 
 ·  A 12 MHz crystal is connected between crystal input terminals XTAL1 and XTAL2 to provide basic clock signal to micro controller for all its internal operation. Two 33 pF capacitors are connected with crystal as shown for biasing and stability
 
-# Circuit operation of angle controller [9]
+## Circuit operation of angle controller [9]
 
 ·   When the circuit power is switched ON, the stepper motor is at rest. This missile (mounted to the shaft of motor) position is marked as 0o or reference. 
 
@@ -57,6 +43,8 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 ·  The micro controller calculates desired number of pulses to be given to motor to rotate it to exact degree of angle. If the new set angle is greater than previous angle of motor than motor rotates CW and vice versa
 
 ·  Motor stops rotating when micro controller stops applying pulses and it reaches the desired angle.
+
+5. Mini missile launcher DIY- https://www.instructables.com/id/Make-a-Mini-Missile-Launcher [10]
 
 # Mechanisms
 

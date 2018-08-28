@@ -102,6 +102,7 @@ In this project a controller is made for a miniature missile launcher.
 14. Use a wireless keyboard to control a missile launcher- http://www.raspberry-pi-geek.com/Archive/2016/15/Use-a-wireless-keyboard-to-control-a-mobile-missile-launcher [29]
 
 ![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png)
+
 Fig.6- Missile Launcher which can be controlled using a keyboard [30]
 
 In this project a controller is made to control the missile launcher. Raspberry pi is used to control its working.

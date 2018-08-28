@@ -84,7 +84,7 @@ S. No. | Components or parts used| Mechanism| Links
 4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ [10]
 6|Proximity sensors| It works by creating an electromagnetic field and detecting disturbances| https://en.wikipedia.org/wiki/Proximity_sensor [11] 
 9|Chassis| Holds the vehicle parts together|
-11|Stepper motor| Used to adjust height| It works on the principle of electromagnetism and moves in steps rather than moving continuously| http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [12]
+11|Stepper motor| It works on the principle of electromagnetism and moves in steps rather than moving continuously| http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [12]
 12|Connecting wire| Connect the circuits to the relevant parts|
 13|Arduino IDE| Used to program the Arduino chip| https://www.arduino.cc/en/Main/Software [13]
 14|Solder| Soldering is a process of joining metals or wires by using a metal of a low melting point |http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html [14]

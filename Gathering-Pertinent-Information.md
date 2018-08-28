@@ -146,19 +146,28 @@ S. No. | Components or parts used| Mechanism| Links
 18|DC motors| It works on the principle that current carrying conductors experience motion inside a magnetic field|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [15]
 19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules [16]
 
-# Market Solutions Available
+# Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:
 
 1. https://www.amazon.in/Toxso-Model-Launcher-Tactical-Missile/dp/B011DXZT0S/ref=sr_1_8?ie=UTF8&qid=1535458450&sr=8-8&keywords=missile+launcher  [32]
 
+It is a 1/72 scale model of a Soviet tactile missile launcher
+
 2. https://www.amazon.in/Ebigvalue-2-4Ghz-Military-Missile-Launcher/dp/B075XDV7QD/ref=sr_1_31?ie=UTF8&qid=1535458563&sr=8-31&keywords=missile+launcher  [33]
+
+It is a 1/14 scale model of a cargo army truck with a missile launcher and it can be controlled by a remote.
 
 3. https://www.amazon.com/Marky-Sparky-Missile-Launcher-Shoots/dp/B07DKFM3P9/ref=sr_1_6?s=toys-and-games&ie=UTF8&qid=1535458854&sr=1-6&keywords=missile+launcher&dpID=41IHT73557L&preST=_SY300_QL70_&dpSrc=srch [34]
 
+It is a blast pad missile launcher and uses compressed air to launch missiles.
+
 4. https://www.amazon.com/Nerf-N-Strike-Thunderblast-Discontinued-manufacturer/dp/B00TDP7R5E/ref=sr_1_8?s=toys-and-games&ie=UTF8&qid=1535458887&sr=1-8&keywords=missile+launcher&dpID=51%252B6pm7AvfL&preST=_SX300_QL70_&dpSrc=srch  [35]
+
+This is a Nerf gun which demonstrates the launching of a projectile.
 
 5. https://www.alibaba.com/product-detail/Plastic-Missile-Model-Kit-1-72_60736913179.html?spm=a2700.7724857.normalList.81.259f24b2JqJF2L [36]
 
+This is a 1/72 model of SS-25 Intercontinental Ballistic missiles.
 
 # Cost 💰 
 S.No. | Component | Price | Links

@@ -63,7 +63,7 @@ S. No. | Components or parts used| Use
 13|Arduino IDE| Used to program the Arduino chip
 
 # Market Solutions Available
-With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product.
+With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers. It can also be used as a prototype to describe the real life product. Moreover the products available in the market are quite expensive and are very fragile.
 
 # References :books: 
 
@@ -74,5 +74,4 @@ With the Advent of modern technology there have been many miniature versions of 
 5. https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf
 6. https://www.instructables.com/id/Wirelessly-Control-A-Robot-Using-Arduino-and-RF-Mo/
 7. https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg
-8. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
-9. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
+8,9. https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller

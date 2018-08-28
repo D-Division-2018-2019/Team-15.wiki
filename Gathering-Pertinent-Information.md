@@ -65,6 +65,41 @@ This model automatically launches missiles as soon as it detects any object in i
 10. Making a water rocket launcher- https://makezine.com/projects/water-rocket-launcher [22]
 Here, a water powered rocket is made from household items. 
 
+11. Make a mini missile launcher- https://www.youtube.com/watch?v=YOhpduBL_Bo [23]
+In this video a missile launcher is made which works on the principle of pistons
+
+12. Bluetooth controlled robot with wireless spy camera- https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer [24]
+
+![Bluetooth robot](https://cdn.instructables.com/FEU/OTB6/IPJZO92S/FEUOTB6IPJZO92S.LARGE.jpg) [25]
+
+In this project a robot is made which works wirelessly on Bluetooth and gives live feed through cameras.
+
+![Schematics](https://cdn.instructables.com/F30/PDUU/IPK1Q37H/F30PDUUIPK1Q37H.LARGE.jpg) [26]
+
+### Schematics
+As shown in the figure,we have connected two Dc Motors in parallel combination for turning the robot. For turning to right. left side Motors will be on and for turning left. right side motors will be on.
+connect ultrasonic sensor vcc pin to digital pin 12 
+trigger to pin 8
+echo to pin 9.
+connect tx of arduino to rx of Bluetooth module and rx of arduino to tx of Bluetooth module.
+During uploading the program disconnect Bluetooth module.
+as shown in figure for running Dc Motors supply external 12v power supply.
+for arduino you can use regulated 5v 
+
+13. Model rocket launcher controller- https://www.instructables.com/id/Model-Rocket-Launch-Controller/ [27]
+![missile launcher controller](https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg) [28]
+
+14. Use a wireless keyboard to control a missile launcher- http://www.raspberry-pi-geek.com/Archive/2016/15/Use-a-wireless-keyboard-to-control-a-mobile-missile-launcher [29]
+
+![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png) [30]
+
+In this project a controller is made to control the missile launcher. Raspberry pi is used to control its working.
+
+15. Model rocket launch controller- https://www.electroschematics.com/9983/model-rocket-launch-controller/ [31]
+
+#### Circuit description
+Initially, when 12VDC supply is fed to the circuit, the green indicator (LED1) lights up to signal that input power is of right polarity and the battery is healthy. When the key lock switch (S1) is turned to position 1 (from its off position), input dc supply is extended to only some parts of the circuit. Now it is possible to do a continuity test by depressing the continuity test push button switch (S2). If the connected igniter is okay, then the yellow indicator (LED2) lights up. Moving S1 to position 2 will “arm” the launch controller. This condition is indicated by the red indicator (LED3). What’s next? If you are ready, just lift the launch switch (S3) cover and flip the switch to the up position. Yes, the rocket flight begins!
+
 # Mechanisms
 
 ## Rocket launcher interface
@@ -142,3 +177,21 @@ With the Advent of modern technology there have been many miniature versions of 
 [21] https://www.youtube.com/watch?v=GabCkxm9_FE&t=1s
 
 [22] https://makezine.com/projects/water-rocket-launcher
+
+[23] https://www.youtube.com/watch?v=YOhpduBL_Bo
+
+[24] https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer/
+
+[25] https://cdn.instructables.com/FEU/OTB6/IPJZO92S/FEUOTB6IPJZO92S.LARGE.jpg
+
+[26] https://cdn.instructables.com/F30/PDUU/IPK1Q37H/F30PDUUIPK1Q37H.LARGE.jpg
+
+[27] https://www.instructables.com/id/Model-Rocket-Launch-Controller/
+
+[28] https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg
+
+[29] http://www.raspberry-pi-geek.com/Archive/2016/15/Use-a-wireless-keyboard-to-control-a-mobile-missile-launcher
+
+[30] http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png
+
+[31] https://www.electroschematics.com/9983/model-rocket-launch-controller/

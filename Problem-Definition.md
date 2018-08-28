@@ -28,13 +28,14 @@ S.No.| Questions| It helps to establish
 
 # Observations after a basic survey
 
-S.no. | Observation and from lit. survey | Requirements |
+S.no. | Observation and from Lit. survey | Requirements |
 ----- | ------------------------------- |  ------------ |
 1| Based on the tendency of children to handle their toys roughly | The toy should be durable
 2| As it is carrying some weight on its top | It should be stable
 3| As it will be used by small children | It should be easy to use
+4| Material used to make toy | The projectiles will be ping pong balls
 
-# Clients objectives
+# Client's objectives
 
 Sl.no | Objectives 
 ----- | ----------
@@ -74,3 +75,12 @@ Make a miniature model of a missile launcher, which can be controlled wirelessly
  Make a miniature model of a missile launcher, which can be controlled wirelessly. It should be safe enough to be used by 
  children below the age of 10 years. It shouldn't have any sharp edges and should be shockproof. It should be controlled 
  wirelessly and should be easy to use. It should be stable and durable. Its total cost should be less than ₹4000. It should work for a minimum of 4 hours. The projectile should travel a distance of 100 cm  when launched. The device should work within a range of 5 m from the controller.
+
+# Establish functions
+1) It will carry 5 projectiles.
+2) It will shoot in all directions.
+3) It will have lights. 
+4) It will move on all surfaces.
+
+# Problem definition version 1.3
+ 

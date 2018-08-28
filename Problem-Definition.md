@@ -37,6 +37,7 @@ Sl.no | Objectives
 3.|It should be shockproof|
 4.|It should be wireless controlled|
 5.|It should be easy to use|
+6.|It should be durable|
 
 # Problem Definition
 Make a model of a missile launcher that can be operated easily by a child and can be controlled wirelessly. It should work for about 4 hours continuously and launch 4 missiles at once. It should move on any surface and launch small projectiles. It should also sense for any obstacle ahead and inform the user. It should have a camera and provide live feed to the user. It's cost should be under 4000 Rupees and its length and breadth should be about 15cm each.

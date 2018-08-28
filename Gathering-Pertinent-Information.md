@@ -45,7 +45,7 @@ The mechanism can be understood by referring to this [file](https://patentimages
 An antenna mounted within a missile launch tube which acts as a communican link between the launcher and the missile. The launch tube is made of fiberglass with a metallic conductor embedded therein to provide radio frequency radiation. The antenna is in the form of a helical conductor and provides radiation in the tube's axial direction. [4]
 For further reading, [read this file](https://patentimages.storage.googleapis.com/8e/d5/85/4423bab8a5a686/US4137819.pdf) [5]
 
-# Table of components: :wrench: 
+# Table of components\parts: :wrench: 
 
 S. No. | Components or parts used| Use
 -------|-------------------------|-----------------------------

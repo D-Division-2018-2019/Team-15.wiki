@@ -42,6 +42,9 @@ S. No. | Components or parts used| Use
 7|Infrared sensors| Used for night vision
 8|Camera| Gives live-feed
 
+# Market Solutions Available
+With the Advent of modern technology there have been many miniature versions of missile launchers for the children to play with. Just like everything, they too have their own set of flaws. Some of these models are too sophisticated to be used by small children. But a small and cheap model can be a perfect toy for children and can be used in schools and colleges to teach the students about the working of missile launchers.
+
 # References
 
 1. https://www.youtube.com/watch?v=FLeVqeZHerE

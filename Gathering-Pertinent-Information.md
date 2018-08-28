@@ -39,7 +39,7 @@ This rover uses an Arduino chip and can be controlled wirelessly.
 
 ·  The micro controller calculates desired number of pulses to be given to motor to rotate it to exact degree of angle. If the new set angle is greater than previous angle of motor than motor rotates CW and vice versa
 
-·  Motor stops rotating when micro controller stops applying pulses and it reaches to desired angle.
+·  Motor stops rotating when micro controller stops applying pulses and it reaches the desired angle.
 
 # Mechanisms
 

@@ -169,6 +169,7 @@ then you use servo motor in missile launcher.this motor is run through servo mec
 Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
 
 ![Servo motor](https://www.hiwin.com/images/100w_r_large.jpg)
+
 Fig.9- Servo Motor [42]
 
 ##  DC motor [43]
@@ -177,8 +178,33 @@ A DC motor is a device that converts electrical energy into mechanical energy.
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
 It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
 
-![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a)+Description+of+DC+motor+components.jpg)
+![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
 Fig.10- Parts of a DC Motor [44]
+
+## LCD display [45]
+ LCD screen is an electronic module. It uses liquid crystal to display visual images. 
+
+### Important codes
+S.No.| Hex code| Command
+-----|---------|--------
+1.|01| Clear display
+2.|02|Return home
+3.|04|Shift cursor to left
+4.|06|Shift cursor to right
+5.|05|Shift display right
+6.|07|Shift display left
+7.|08|Display off, cursor off
+8.|0A|Display off, cursor on
+9.|0C|Display on, cursor off
+10.|0E|Display on, cursor blinking
+11.|0E|Display on, cursor blinking
+12.|10|Shift cursor position to left
+13.|14|Shift cursor position to right
+14.|18|Shift the entire display to left
+15.|1C|Shift the entire display to right
+16.|80|Force cursor to beginning (first line)
+17.|c0|Force cursor to beginning (second line)
+18.|38|2 lines and 5X7 matrix
 
 # Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:
@@ -308,3 +334,5 @@ S.No. | Component | Price | Links
 [43] https://www.elprocus.com/dc-motor-basics-types-application
 
 [44] http://slideplayer.com/slide/5977324/20/images/5/a)+Description+of+DC+motor+components.jpg
+
+[45] https://electronicsforu.com/resources/learn-electronics/16x2-lcd-pinout-diagram

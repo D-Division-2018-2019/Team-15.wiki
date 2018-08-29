@@ -168,7 +168,7 @@ A servo motor is a device which can push or rotate an object. If you want to tar
 then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.
 Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
 
-##  DC motor [42]
+##  DC motor [43]
 
 A DC motor is a device that converts electrical energy into mechanical energy.
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
@@ -294,3 +294,7 @@ S.No. | Component | Price | Links
 [39] https://en.wikipedia.org/wiki/Proximity_sensor
 
 [40] https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg
+
+[41] https://circuitdigest.com/article/servo-motor-basics
+
+[43] https://www.elprocus.com/dc-motor-basics-types-application

@@ -177,8 +177,8 @@ A DC motor is a device that converts electrical energy into mechanical energy.
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
 It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
 
-![DC Motor](https://www.online-sciences.com/physics/dc-motor-uses-structure-how-to-increase-the-efficiency-of-rotation-of-electric-motor/attachment/dc-motor-2/)
-Fig.10- A Brushed DC Motor [44]
+![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a)+Description+of+DC+motor+components.jpg)
+Fig.10- Parts of a DC Motor [44]
 
 # Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:
@@ -307,4 +307,4 @@ S.No. | Component | Price | Links
 
 [43] https://www.elprocus.com/dc-motor-basics-types-application
 
-[44] https://www.online-sciences.com/physics/dc-motor-uses-structure-how-to-increase-the-efficiency-of-rotation-of-electric-motor/attachment/dc-motor-2/
+[44] http://slideplayer.com/slide/5977324/20/images/5/a)+Description+of+DC+motor+components.jpg

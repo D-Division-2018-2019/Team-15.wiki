@@ -156,11 +156,23 @@ Arduino is one of the most widely used microcontroller chips and kits. Arduino b
 
 Fig.7- Arduino Uno SMD R3 [38]
 
-## Proximity Sensor [39]
+##  Proximity Sensor [39]
 
 Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation". 
 ![Proximity sensor](https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg)
 Fig.8- Infrared Proximity Sensor [40]
+
+##  Servo motor [41]
+
+A servo motor is a device which can push or rotate an object. If you want to target at some specific angles or distance, 
+then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.
+Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
+
+##  DC motor [42]
+
+A DC motor is a device that converts electrical energy into mechanical energy.
+It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
+It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
 
 # Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:

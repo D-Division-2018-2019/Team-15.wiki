@@ -168,11 +168,17 @@ A servo motor is a device which can push or rotate an object. If you want to tar
 then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.
 Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
 
+![Servo motor](https://www.hiwin.com/images/100w_r_large.jpg)
+Fig.9- Servo Motor [42]
+
 ##  DC motor [43]
 
 A DC motor is a device that converts electrical energy into mechanical energy.
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
 It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
+
+![DC Motor](https://www.online-sciences.com/physics/dc-motor-uses-structure-how-to-increase-the-efficiency-of-rotation-of-electric-motor/attachment/dc-motor-2/)
+Fig.10- A Brushed DC Motor [44]
 
 # Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:
@@ -297,4 +303,8 @@ S.No. | Component | Price | Links
 
 [41] https://circuitdigest.com/article/servo-motor-basics
 
+[42] https://www.hiwin.com/images/100w_r_large.jpg
+
 [43] https://www.elprocus.com/dc-motor-basics-types-application
+
+[44] https://www.online-sciences.com/physics/dc-motor-uses-structure-how-to-increase-the-efficiency-of-rotation-of-electric-motor/attachment/dc-motor-2/

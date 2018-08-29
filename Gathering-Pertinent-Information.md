@@ -146,6 +146,22 @@ S. No. | Components or parts used| Mechanism| Links
 18|DC motors| It works on the principle that current carrying conductors experience motion inside a magnetic field|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [15]
 19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules [16]
 
+# Description of components used
+
+## Arduino Uno [37]
+
+Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes.
+
+![Arduino chip](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
+Fig.7- Arduino Uno SMD R3 [38]
+
+## Proximity Sensor [39]
+
+Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation". 
+![Proximity sensor](https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg)
+Fig.8- Infrared Proximity Sensor [40]
+
 # Market Solutions Available 👍 👎 
 The solutions available in market right now are as follows:
 
@@ -258,3 +274,11 @@ S.No. | Component | Price | Links
 [35]  https://www.amazon.com/Nerf-N-Strike-Thunderblast-Discontinued-manufacturer/dp/B00TDP7R5E/ref=sr_1_8?s=toys-and-games&ie=UTF8&qid=1535458887&sr=1-8&keywords=missile+launcher&dpID=51%252B6pm7AvfL&preST=_SX300_QL70_&dpSrc=srch
 
 [36] https://www.alibaba.com/product-detail/Plastic-Missile-Model-Kit-1-72_60736913179.html?spm=a2700.7724857.normalList.81.259f24b2JqJF2L
+
+[37]https://en.wikipedia.org/wiki/Arduino#Official_boards
+
+[38] https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg
+
+[39] https://en.wikipedia.org/wiki/Proximity_sensor
+
+[40] https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg

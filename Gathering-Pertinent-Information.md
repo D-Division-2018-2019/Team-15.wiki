@@ -12,7 +12,7 @@ There are various types of products sold in the market but they are not suitable
 
 ![Remote controlled robot](https://cdn.instructables.com/FPA/HMY2/HMVJ9LD6/FPAHMY2HMVJ9LD6.LARGE.jpg) 
 
-                                  Fig.1- Remote Controlled Robot [7]
+                                  Fig.1-Remote Controlled Robot [7]
 
 This rover uses an Arduino chip and can be controlled wirelessly.
 
@@ -183,7 +183,8 @@ It is of vital importance for the industry today and is also important for engin
 It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
 
 ![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
-Fig.10- Parts of a DC Motor [44]
+
+                                                 Fig.10- Parts of a DC Motor [44]
 
 ## LCD display [45]
  LCD screen is an electronic module. It uses liquid crystal to display visual images. 

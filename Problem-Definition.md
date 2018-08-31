@@ -85,4 +85,4 @@ Make a miniature model of a missile launcher, which can be controlled wirelessly
 # Problem definition version 1.3
  Make a miniature model of a missile launcher, which can be controlled wirelessly. It should be safe enough to be used by 
  children below the age of 10 years. It shouldn't have any sharp edges and should be shockproof. It should be controlled 
- wirelessly and should be easy to use. It should be stable and durable. Its total cost should be less than ₹4000. It should work for a minimum of 4 hours. The projectile should travel a distance of 100 cm  when launched. The device should work within a range of 5 m from the controller. It will carry 5 projectiles and shoot in all directions. It will have lights and move in all directions . 
+ wirelessly and should be easy to use. It should be stable and durable. Its total cost should be less than ₹4000. It should work for a minimum of 4 hours. The projectile should travel a distance of 100 cm  when launched. The device should work within a range of 5 m from the controller. It will carry 5 projectiles and shoot 4 projectiles simultaneously in any directions. It will have lights and move in all directions . 

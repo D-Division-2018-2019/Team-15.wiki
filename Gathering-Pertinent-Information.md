@@ -77,7 +77,7 @@ The circuit is built using micro controller AT89C52, stepper motor driver chip U
 6. Paper rocket launcher- https://www.instructables.com/id/100-Yard-Paper-Rocket-Launcher [12]
 ![Paper rocket launcher](https://cdn.instructables.com/FZ3/E04R/GYQFMVYZ/FZ3E04RGYQFMVYZ.LARGE.jpg) 
 
-                                                    Fig.2- Paper Rocket Launcher [13]
+                                         Fig.5- Paper Rocket Launcher [13]
 
 Here a paper rocket is made which is launched by using compressed air. It uses valves and batteries.
 
@@ -100,13 +100,13 @@ In this video a missile launcher is made which works on the principle of pistons
 
 ![Bluetooth robot](https://cdn.instructables.com/FEU/OTB6/IPJZO92S/FEUOTB6IPJZO92S.LARGE.jpg)
 
-                                            Fig.3- A Robot Controlled Wirelessly via Bluetooth [20]
+                                            Fig.6- A Robot Controlled Wirelessly via Bluetooth [20]
 
 In this project a robot is made which works wirelessly on Bluetooth and gives live feed through cameras.
 
 ![Schematics](https://cdn.instructables.com/F30/PDUU/IPK1Q37H/F30PDUUIPK1Q37H.LARGE.jpg) 
 
-                                             Fig.4- Schematics of the above mentioned robot  [21]
+                                             Fig.7- Schematics of the above mentioned robot  [21]
 
 ### Schematics
 As shown in the figure,we have connected two Dc Motors in parallel combination for turning the robot. For turning to right. left side Motors will be on and for turning left. right side motors will be on.
@@ -121,7 +121,7 @@ for arduino you can use regulated 5v
 13. Model rocket launcher controller- https://www.instructables.com/id/Model-Rocket-Launch-Controller/ [22]
 ![missile launcher controller](https://cdn.instructables.com/FHQ/GN7A/FTY4CHCN/FHQGN7AFTY4CHCN.LARGE.jpg)
 
-                                            Fig.5- A Controller for a Missile Launcher [23]
+                                            Fig.8- A Controller for a Missile Launcher [23]
 
 In this project a controller is made for a miniature missile launcher.
 
@@ -129,7 +129,7 @@ In this project a controller is made for a miniature missile launcher.
 
 ![Missile launcher](http://www.raspberry-pi-geek.com/var/rpi/storage/images/archive/2016/15/use-a-wireless-keyboard-to-control-a-mobile-missile-launcher/figure-1/21780-1-eng-US/Figure-1_lightbox.png)
 
-       Fig.6- Missile Launcher which can be controlled using a keyboard [25]
+       Fig.9- Missile Launcher which can be controlled using a keyboard [25]
 
 In this project a controller is made to control the missile launcher. Raspberry pi is used to control its working.
 
@@ -175,14 +175,14 @@ Arduino is one of the most widely used microcontroller chips and kits. Arduino b
 
 ![Arduino chip](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
 
-                      Fig.7- Arduino Uno SMD R3 [38]
+                      Fig.10- Arduino Uno SMD R3 [38]
 
 ##  Proximity Sensor [39]
 
 Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation". 
 ![Proximity sensor](https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg)
 
-                                                 Fig.8- Infrared Proximity Sensor [40]
+                                                 Fig.11- Infrared Proximity Sensor [40]
 
 ##  Servo motor [41]
 
@@ -192,7 +192,7 @@ Due to these functions of motors, they are being used in many applications like 
 
 ![Servo motor](https://www.hiwin.com/images/100w_r_large.jpg)
 
-                                            Fig.9- Servo Motor [42]
+                                            Fig.12- Servo Motor [42]
 
 ##  DC motor [43]
 
@@ -202,7 +202,7 @@ It consists of a current carrying coil which rotates under the influence of an e
 
 ![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
 
-                                                 Fig.10- Parts of a DC Motor [44]
+                                                 Fig.13- Parts of a DC Motor [44]
 
 ## LCD display [45]
  LCD screen is an electronic module. It uses liquid crystal to display visual images. 

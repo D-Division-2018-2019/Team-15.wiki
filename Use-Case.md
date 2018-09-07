@@ -23,6 +23,7 @@ S.no | User action | Machine action
 4) Reloading.
 
 S.no | User action | Machine action
+------|--------------|--------------
 1)| Press the reload button | Read the input, Reload the projectile into the launcher.
  
 

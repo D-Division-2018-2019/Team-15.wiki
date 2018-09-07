@@ -22,7 +22,7 @@ S.no | User action | Machine action
 
 S.no | User action | Machine action
 ------|-------------|---------------
-1)|Aim the launcher|Read the input and display it,
+1)|Aim the launcher|Read the input and display it
 -|--|Rotate the launcher by the specified angle
 2)| Shoot | Read the input,Launch the projectile
 
@@ -30,14 +30,9 @@ S.no | User action | Machine action
 
 S.no | User action | Machine action
 ------|--------------|--------------
-1)| Press the reload button | Read the input, Reload the projectile into the launcher.|
+1)| Press the reload button | Read the input
+-|--|Reload the projectile into the launcher
  
-
-
-
-
-
-
 # Black Box
 ![ready black boc](https://user-images.githubusercontent.com/42487913/45216745-3dcad200-b2bf-11e8-91bf-0a2eff4dd2ed.jpg)
 # Glass box

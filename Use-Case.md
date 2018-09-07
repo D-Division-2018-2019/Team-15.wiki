@@ -1,30 +1,31 @@
 # Use Case
 
 # User Actions and Machine Actions
+
 1) Switch on/off.
 
 S.no | User action | Machine action 
 -----|-------------|----------------
-1) |Press the switch|Complete or break the circuit as per the input , Display a relevant message.
+1) |Press the switch|Complete or break the circuit as per the input , Display a relevant message.|
 
 2) Moving.
 
 S.no | User action | Machine action
 -----|-------------|----------------
-1) |Instruct the device to move. | Read the instructions and Move in the specified direction .
+1) |Instruct the device to move. | Read the instructions and Move in the specified direction .|
 
 3) Shooting.
 
 S.no | User action | Machine action
 ------|-------------|---------------
-1)|Aim the launcher|Read the input and display it, Rotate the launcher by the specified angle.
-2)| Shoot | Read the input,Launch the projectile.
+1)|Aim the launcher|Read the input and display it, Rotate the launcher by the specified angle.|
+2)| Shoot | Read the input,Launch the projectile.|
 
 4) Reloading.
 
 S.no | User action | Machine action
 ------|--------------|--------------
-1)| Press the reload button | Read the input, Reload the projectile into the launcher.
+1)| Press the reload button | Read the input, Reload the projectile into the launcher.|
  
 
 

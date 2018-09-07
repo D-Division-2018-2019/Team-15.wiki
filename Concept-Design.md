@@ -44,4 +44,4 @@ S.no | User action | Machine action
 ![screenshot 3](https://user-images.githubusercontent.com/42487913/45224233-141da500-b2d7-11e8-90e0-a0e9095c6ad7.png)
 
  
-# Possible Design
+# Concept Design

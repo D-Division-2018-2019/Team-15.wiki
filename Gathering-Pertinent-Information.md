@@ -196,9 +196,9 @@ Due to these functions of motors, they are being used in many applications like 
 
 ##  DC motor 
 
-A DC motor is a device that converts electrical energy into mechanical energy.[43]
+A DC motor is a device that converts electrical energy into mechanical energy.
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
-It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
+It consists of a current carrying coil which rotates under the influence of an electromagnetic field.[43]
 
 ![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
 

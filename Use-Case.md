@@ -12,7 +12,7 @@ S.no | User action | Machine action
 S.no | User action | Machine action
 -----|-------------|----------------
 1) |Instruct the device to move. | -Read the instructions.
-|                           |-Move in the specify direction .  
+1)|                           |-Move in the specify direction .  
 
 
 

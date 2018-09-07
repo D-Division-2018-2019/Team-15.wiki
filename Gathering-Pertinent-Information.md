@@ -177,26 +177,26 @@ Arduino is one of the most widely used microcontroller chips and kits. Arduino b
 
                       Fig.10- Arduino Uno SMD R3 [38]
 
-##  Proximity Sensor [39]
+##  Proximity Sensor 
 
-Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation". 
+Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation". [39]
 ![Proximity sensor](https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg)
 
                                                  Fig.11- Infrared Proximity Sensor [40]
 
-##  Servo motor [41]
+##  Servo motor 
 
 A servo motor is a device which can push or rotate an object. If you want to target at some specific angles or distance, 
-then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.
+then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.[41]
 Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
 
 ![Servo motor](https://www.hiwin.com/images/100w_r_large.jpg)
 
                                             Fig.12- Servo Motor [42]
 
-##  DC motor [43]
+##  DC motor 
 
-A DC motor is a device that converts electrical energy into mechanical energy.
+A DC motor is a device that converts electrical energy into mechanical energy.[43]
 It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
 It consists of a current carrying coil which rotates under the influence of an electromagnetic field.
 

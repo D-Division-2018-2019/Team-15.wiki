@@ -47,3 +47,15 @@ S.no | User action | Machine action
 
  
 # Concept Design
+
+## Design 1
+![20180908_002604](https://user-images.githubusercontent.com/42578957/45238686-58716b00-b300-11e8-8582-5a07f5a54265.jpg)
+
+## Design 2
+![20180908_002613](https://user-images.githubusercontent.com/42578957/45238729-7b038400-b300-11e8-96b8-382441f006bc.jpg)
+
+## Design 3
+![20180908_002535](https://user-images.githubusercontent.com/42578957/45238796-ad14e600-b300-11e8-9707-63aa2e3968ec.jpg)
+
+## Design 4
+![20180908_002520](https://user-images.githubusercontent.com/42578957/45238875-ecdbcd80-b300-11e8-979d-dc20e0c4d534.jpg)

@@ -11,8 +11,8 @@ Squash ball machine is a device that can launch squash balls at different angles
 
                                              Fig.1-Squash Ball Machine[2]
 
-## MZKT-6922 [3]
-It is a Russian 6X6 transporter erector launcher.
+## MZKT-6922 
+It is a Russian 6X6 transporter erector launcher.[3]
 ![MZKT-6922](http://www.ausairpower.net/PVO-SV/Buk-M2E-MZKT-6922-TELAR-1S.jpg)
 
                                       Fig.2- MZKT-6922 [4]

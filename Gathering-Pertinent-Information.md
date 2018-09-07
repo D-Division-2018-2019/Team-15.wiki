@@ -5,11 +5,11 @@ With the advancement of science and technology, standards of war have also advan
 
 Some of the existing solutions to the given problem are mentioned below:
 
-## Squash Ball Machine [1]
-Squash ball machine is a device that can launch squash balls at different angles. It can also launch balls at different speeds. It is used by squash players for their training.
-![Squash ball machine](http://www.cz-squash.net/wp-content/uploads/2015/04/15-04-22-ball-squash-machine-02-800-400.jpg) [2]
+## Squash Ball Machine 
+Squash ball machine is a device that can launch squash balls at different angles. It can also launch balls at different speeds. It is used by squash players for their training.[1]
+![Squash ball machine](http://www.cz-squash.net/wp-content/uploads/2015/04/15-04-22-ball-squash-machine-02-800-400.jpg) 
 
-                                             Fig.1-Squash Ball Machine
+                                             Fig.1-Squash Ball Machine[2]
 
 ## MZKT-6922 [3]
 It is a Russian 6X6 transporter erector launcher.

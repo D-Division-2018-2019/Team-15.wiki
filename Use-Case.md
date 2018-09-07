@@ -4,7 +4,7 @@
 1) Switch on/off.
 User action | Machine action 
 ------------|----------------
-Press the switch|Display a relevant message 
+|Press the switch|Display a relevant message|
 
 
 

@@ -22,8 +22,9 @@ S.no | User action | Machine action
 
 S.no | User action | Machine action
 ------|-------------|---------------
-1)|Aim the launcher|Read the input and display it, Rotate the launcher by the specified angle.|
-2)| Shoot | Read the input,Launch the projectile.|
+1)|Aim the launcher|Read the input and display it,
+-|--|Rotate the launcher by the specified angle
+2)| Shoot | Read the input,Launch the projectile
 
 4) Reloading.
 

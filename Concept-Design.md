@@ -16,7 +16,7 @@ S.no | User action | Machine action
 S.no | User action | Machine action
 -----|-------------|----------------
 1)|Instruct the device to move. | Read the instructions
--|--|Move in the specifies direction
+-|--|Move in the specified direction
 
 3) Shooting.
 
@@ -24,7 +24,8 @@ S.no | User action | Machine action
 ------|-------------|---------------
 1)|Aim the launcher|Read the input and display it
 -|--|Rotate the launcher by the specified angle
-2)| Shoot | Read the input,Launch the projectile
+2)| Shoot | Read the input
+-|--|Launch the projectile
 
 4) Reloading.
 

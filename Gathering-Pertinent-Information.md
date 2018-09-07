@@ -204,8 +204,8 @@ It consists of a current carrying coil which rotates under the influence of an e
 
                                                  Fig.13- Parts of a DC Motor [44]
 
-## LCD display [45]
- LCD screen is an electronic module. It uses liquid crystal to display visual images. 
+## LCD display 
+ LCD screen is an electronic module. It uses liquid crystal to display visual images.[45] 
 
 ### Important codes
 S.No.| Hex code| Command

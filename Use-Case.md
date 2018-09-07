@@ -1,11 +1,5 @@
 # Use Case
 
- 
-
-
-![img_20180907_180411](https://user-images.githubusercontent.com/42490822/45220389-97d19480-b2cb-11e8-8679-c5bcf6933cca.png)
-
-
 # User Actions and Machine Actions
 
 1) Switch on/off.

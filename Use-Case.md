@@ -5,14 +5,14 @@
 
 S.no | User action | Machine action 
 -----|-------------|----------------
-1) |Press the switch|Display a relevant message
+1|Press the switch | Display a relevant message
 
 2) Moving.
 
 S.no | User action | Machine action
 -----|-------------|----------------
-1) |Instruct the device to move. | -Read the instructions.
--|--                           |-Move in the specify direction .  
+1|Instruct the device to move. | Read the instructions.
+ --|--| Move in the specified direction .  
 
 
 

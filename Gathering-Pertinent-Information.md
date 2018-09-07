@@ -169,9 +169,9 @@ S. No. | Components or parts used| Mechanism| Links
 
 # Description of components used
 
-## Arduino Uno [37]
+## Arduino Uno 
 
-Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes.
+Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes.[37]
 
 ![Arduino chip](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
 

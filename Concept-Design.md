@@ -40,9 +40,10 @@ S.no | User action | Machine action
 ![glass box](https://user-images.githubusercontent.com/42487913/45216667-052af880-b2bf-11e8-8675-decc5e492460.jpg)
 
 
+
 # Morphological Table
 
-![screenshot 3](https://user-images.githubusercontent.com/42487913/45224233-141da500-b2d7-11e8-90e0-a0e9095c6ad7.png)
+![screenshot 8](https://user-images.githubusercontent.com/42487913/45232686-f0b22480-b2ed-11e8-9016-fb7c24846dae.png)
 
  
 # Concept Design

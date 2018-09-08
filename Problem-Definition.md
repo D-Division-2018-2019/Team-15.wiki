@@ -57,8 +57,8 @@ Wireless control|1|0|1|1|----------|3
 
 # Ranking of objectives
 1) Safety.
-2) Wireless control.
-3) Easy to use.
+2) Wireless connectivity
+3) Ease of use.
 4) Stability.
 5) Durability.
 

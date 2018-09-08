@@ -2,7 +2,7 @@
 
 ![screenshot 11](https://user-images.githubusercontent.com/42490822/45250714-ae70fd80-b356-11e8-96e7-dbc9e1d514fa.png)
 
-# User Actions and Machine Actions
+# User Actions and Machine Actions 🤖 
 
 1) Switch on/off.
 
@@ -45,7 +45,7 @@ S.no | User action | Machine action
 
 
 
-# Morphological Table
+# Morphological Table 📊 
 
 ![screenshot 9](https://user-images.githubusercontent.com/42487913/45250523-749df800-b352-11e8-83f7-b646b20b65d8.png)
 
@@ -54,7 +54,7 @@ S.no | User action | Machine action
 
 
  
-# Concept Design
+# Concept Design 🎨 
 
 ## Design 1
 ![20180908_002604](https://user-images.githubusercontent.com/42578957/45238686-58716b00-b300-11e8-8582-5a07f5a54265.jpg)

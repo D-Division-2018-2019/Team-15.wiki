@@ -41,7 +41,7 @@ S.no | User action | Machine action
 # Black Box
 ![ready black boc](https://user-images.githubusercontent.com/42487913/45216745-3dcad200-b2bf-11e8-91bf-0a2eff4dd2ed.jpg)
 # Glass box
-![glass box](https://user-images.githubusercontent.com/42487913/45216667-052af880-b2bf-11e8-8675-decc5e492460.jpg)
+![screenshot 12](https://user-images.githubusercontent.com/42487913/45254763-0fbac000-b39b-11e8-9322-90352821a37e.png)
 
 
 

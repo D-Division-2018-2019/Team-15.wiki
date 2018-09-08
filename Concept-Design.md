@@ -47,7 +47,7 @@ S.no | User action | Machine action
 
 # Morphological Table
 
-![screenshot 8](https://user-images.githubusercontent.com/42487913/45232686-f0b22480-b2ed-11e8-9016-fb7c24846dae.png)
+![screenshot 9](https://user-images.githubusercontent.com/42487913/45250523-749df800-b352-11e8-83f7-b646b20b65d8.png)
 
  
 # Concept Design

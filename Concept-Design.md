@@ -1,6 +1,6 @@
 # Use case
 
-![screenshot 8](https://user-images.githubusercontent.com/42490822/45250661-6b625a80-b355-11e8-9004-32888f4d9fd0.png)
+
 
 # User Actions and Machine Actions
 

@@ -9,7 +9,7 @@
 S.no | User action | Machine action 
 -----|-------------|----------------
 1)|Press the switch on button|It completes the circuit
--|--|Energy starts to flow
+-|--|Energy starts flowing
 -|--|Display "Power on"
 2)|Press the switch off button|It breaks the circuit
 -|--|Energy stops flowing

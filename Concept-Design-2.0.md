@@ -14,7 +14,7 @@ S.No.| Objective | Weightage
 4.|Stablity|
 5.|Durability|
 
-# PUBG Chart 📈 
+# PUGH Chart 📈 
 Objectives| Design 1|Design 2|Design 3|Design 4
 ----------|---------|--------|--------|--------
 Stability|  |  |  |

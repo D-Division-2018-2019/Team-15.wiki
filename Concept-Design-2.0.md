@@ -22,3 +22,27 @@ Wireless Connectivity|  |  |  |
 Ease of Use|  |  |  |
 Stability| | | |
 Durability| | | |
+
+# Justification
+Design No.| Objectives | Score Given | Justification
+----------|------------|-------------|--------------
+1.| Stability | | 
+ -- | Wireless Connectivity | |
+  --| Ease of use| |
+--  |Stability | |
+ -- | Durability | |
+2.| Stability | | 
+-- | Wireless Connectivity | |
+-- | Ease of use| |
+-- |Stability | |
+-- | Durability | |
+3.| Stability | | 
+-- | Wireless Connectivity | |
+-- | Ease of use| |
+-- |Stability | |
+-- | Durability | |
+4.| Stability | | 
+-- | Wireless Connectivity | |
+-- | Ease of use| |
+-- |Stability | |
+-- | Durability | |

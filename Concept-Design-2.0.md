@@ -29,23 +29,23 @@ Total Score| 0|-22 |45 |29
 # Justification
 Design No.| Objectives | Score Given | Justification
 ----------|------------|-------------|--------------
-1.| Safety | | 
- -- | Wireless Connectivity | |
-  --| Ease of use| |
---  |Stability | |
- -- | Durability | |
-2.| Safety | | 
--- | Wireless Connectivity | |
--- | Ease of use| |
--- |Stability | |
--- | Durability | |
-3.| Safety | | 
--- | Wireless Connectivity | |
--- | Ease of use| |
--- |Stability | |
--- | Durability | |
-4.| Safety | | 
--- | Wireless Connectivity | |
--- | Ease of use| |
--- |Stability | |
--- | Durability | |
+1.| Safety |0 | Datum 
+ -- | Wireless Connectivity |0 |Datum
+  --| Ease of use|0 |Datum
+--  |Stability |0 |Datum
+ -- | Durability |0 |Datum
+2.| Safety |- | The tube may burst and it may hurt the user
+-- | Wireless Connectivity |+ |Bluetooth provides better connectivity
+-- | Ease of use|- | It is very difficult to control the vehicle and it is nearly impossible to steer it
+-- |Stability |-- | The vehicle won't be very stable as the air cushions are very bouncy
+-- | Durability |-- | The air cushion and blower are not very durable and are very difficult to replace if damaged
+3.| Safety |++ | The tracks are very safe and pipes hold the balls properly
+-- | Wireless Connectivity |+ | It provides better connectivity and has a huge range
+-- | Ease of use|+ |It is easy to control and the shooting mechanism is also simple
+-- |Stability |++ |The tracks provide stability and it remains stable even while turning
+-- | Durability |++ |The tracks are very durable and don't get damaged easily and pistons are also long-lasting
+4.| Safety |+ |The hybrid system makes it safe to use and provides better traction
+-- | Wireless Connectivity |+ | It provides good connection and has connectivity over long ranges also
+-- | Ease of use|+ | It provides better traction and is easy to use
+-- |Stability |+ | The broad base of hind tracks provide proper stability and the vehicle becomes properly balanced
+-- | Durability |+ | The tracks are very durable and the parts can be replaced easily

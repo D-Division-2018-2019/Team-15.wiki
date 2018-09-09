@@ -17,11 +17,14 @@ S.No.| Objective | Weightage
 # PUGH Chart 📈 
 Objectives| Design 1|Design 2|Design 3|Design 4
 ----------|---------|--------|--------|--------
-Safety| Datum | |  |
-Wireless Connectivity| Datum |  |  |
-Ease of Use| Datum |  |  |
-Stability| Datum | | |
-Durability| Datum | | |
+Safety| Datum |- | ++ |+
+Wireless Connectivity| Datum |+ |+ |+
+Ease of Use| Datum |- |+ |+
+Stability| Datum |-- |++ |+
+Durability| Datum |-- |++ |+
++Score| 0|7 |45 |29
+-Score| 0|29 |0 |0
+Total Score| 0|-22 |45 |29
 
 # Justification
 Design No.| Objectives | Score Given | Justification

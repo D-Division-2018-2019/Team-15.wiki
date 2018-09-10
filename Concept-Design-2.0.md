@@ -27,7 +27,7 @@ Durability| Datum |-- |++ |+
 Total Score| 0|-22 |45 |29
 
 ### Selected Design
-As per the score of the PUH Chart, the selected design is design no. 3
+As per the score of the PUGH Chart, the selected design is design no. 3
 
 # Justification
 Design No.| Objectives | Score Given | Justification

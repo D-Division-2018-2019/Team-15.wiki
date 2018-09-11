@@ -26,10 +26,10 @@ Durability| Datum |-- |++ |+
 -Score| 0|29 |0 |0
 Total Score| 0|-22 |45 |29
 
-### Selected Design
+### Selected Design 🏅 
 As per the score of the PUGH Chart, the selected design is design no. 3
 
-# Justification
+# Justification ⚖️ 
 Design No.| Objectives | Score Given | Justification
 ----------|------------|-------------|--------------
 1.| Safety |0 | Datum 

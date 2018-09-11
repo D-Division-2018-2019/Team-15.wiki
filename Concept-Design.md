@@ -57,14 +57,13 @@ S.no | User action | Machine action
 # Concept Design 🎨 
 
 ## Design 1
-![screenshot 1](https://user-images.githubusercontent.com/42578957/45266760-ba0b1400-b47d-11e8-9d1b-bff70e3a70d4.png)
-
+![img_20180911_150635](https://user-images.githubusercontent.com/42487913/45352177-880cc580-b5d5-11e8-8b55-aafaad90f9cf.jpg)
 
 ## Design 2
-![screenshot 2](https://user-images.githubusercontent.com/42578957/45266799-82e93280-b47e-11e8-94fb-6bc456149419.png)
+![img_20180911_150633](https://user-images.githubusercontent.com/42487913/45352251-b12d5600-b5d5-11e8-86a0-ff3ad9fa40e7.jpg)
 
 ## Design 3
-![screenshot 4](https://user-images.githubusercontent.com/42578957/45266813-c80d6480-b47e-11e8-81de-f7f7a4e381a5.png)
+![img_20180911_150625](https://user-images.githubusercontent.com/42487913/45352262-b8546400-b5d5-11e8-9569-23267266cb22.jpg)
 
 ## Design 4
-![screenshot 3](https://user-images.githubusercontent.com/42578957/45266826-fa1ec680-b47e-11e8-92a9-cbd8acb7e09b.png)
+![img_20180911_150617](https://user-images.githubusercontent.com/42487913/45352281-c4d8bc80-b5d5-11e8-94da-d8dd18d2d06b.jpg)

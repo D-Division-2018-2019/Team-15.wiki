@@ -56,6 +56,13 @@ Design No.| Objectives | Score Given | Justification
 # Clustering of Sub-Systems
 ![screenshot 13](https://user-images.githubusercontent.com/42487913/45557258-d2eb3f00-b85a-11e8-971f-9033e7d55ec9.png)
 
+## List of Sub Systems
+- User Interface System
+- Moving System
+- Shooting System
+- Reloading System
+- Storage System
+
 # Interaction Between Sub-System
 
 ### User Interface System
@@ -66,6 +73,12 @@ User Interface System| | Moving System| Shooting System| Reloading System| Stora
 -|Energy|1|1|1|1
 -|Spatial|0|0|0|0
 
+- User Interface System to Moving System (Data)- user interface system sends data in form of commands from the user to the moving system
+- User Interface System to Shooting System (Data)- user interface system sends commands to launch the projectile to the shooting system
+- User Interface System to Reloading System (Data)- it sends commands to the reloading system to reload the projectiles
+- User Interface System to Storage System (Data)- it commands the storage system to accept the balls and send them to the reloading system as and when needed.
+- User Interface System controls the flow of energy to all the subsystems
+
 ### Moving System
 Moving system| | User Interface System| Shooting System| Reloading System| Storage System
 ---------------------|-|--------------|----------------|-----------------|---------------
@@ -73,6 +86,10 @@ Moving system| | User Interface System| Shooting System| Reloading System| Stora
 -|Data|1|0|0|0
 -|Energy|1|0|0|0
 -|Spatial|1|1|1|1
+
+- Moving System and User Interface System (Data)- user interface system commands it to move
+- Moving System and User Interface System (Energy)- it receives energy from the user interface system when needed.
+- Moving System is in contact with all other subsystems.
 
 ### Shooting System
 Shooting System| | User Interface System |Moving System| Reloading System| Storage System

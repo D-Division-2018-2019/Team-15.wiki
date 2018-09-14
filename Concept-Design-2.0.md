@@ -55,3 +55,37 @@ Design No.| Objectives | Score Given | Justification
 
 # Clustering of Sub-Systems
 ![screenshot 13](https://user-images.githubusercontent.com/42487913/45557258-d2eb3f00-b85a-11e8-971f-9033e7d55ec9.png)
+
+# Interaction Between Sub-System
+
+### User Interface System
+User Interface System| | Moving System| Shooting System| Reloading System| Storage System
+---------------------|-|--------------|----------------|-----------------|---------------
+-|Material| 0|0|0|0
+-|Data|1|1|1|1
+-|Energy|1|1|1|1
+-|Spatial|0|0|0|0
+
+### Moving System
+Moving system| | User Interface System| Shooting System| Reloading System| Storage System
+---------------------|-|--------------|----------------|-----------------|---------------
+-|Material| 0|0|0|0
+-|Data|1|0|0|0
+-|Energy|1|0|0|0
+-|Spatial|1|1|1|1
+
+### Shooting System
+Shooting System| | User Interface System |Moving System| Reloading System| Storage System
+---------------------|-|--------------|----------------|-----------------|---------------
+-|Material| 0|0|1|1
+-|Data|1|0|1|0
+-|Energy|1|0|0|0
+-|Spatial|1|1|1|1
+
+### Reloading System
+Reloading System| |User Interface System |Moving System| Shooting System| Storage System
+---------------------|-|--------------|----------------|-----------------|---------------
+-|Material| 0|0|1|1
+-|Data|1|0|1|1
+-|Energy|1|0|1|1
+-|Spatial|1|1|1|1

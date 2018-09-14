@@ -56,7 +56,7 @@ Design No.| Objectives | Score Given | Justification
 # Clustering of Sub-Systems
 ![screenshot 13](https://user-images.githubusercontent.com/42487913/45557258-d2eb3f00-b85a-11e8-971f-9033e7d55ec9.png)
 
-## List of Sub Systems
+# List of Sub Systems
 - User Interface System
 - Moving System
 - Shooting System

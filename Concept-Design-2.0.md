@@ -94,10 +94,16 @@ Moving system| | User Interface System| Shooting System| Reloading System| Stora
 ### Shooting System
 Shooting System| | User Interface System |Moving System| Reloading System| Storage System
 ---------------------|-|--------------|----------------|-----------------|---------------
--|Material| 0|0|1|1
+-|Material| 0|0|1|0
 -|Data|1|0|1|0
 -|Energy|1|0|0|0
 -|Spatial|1|1|1|1
+
+- Shooting System and Reloading System (Material)- the reloading system reloads the balls into the shooting system
+- Shooting System and User Interface System (Data)- it receives commands to shoot from the user interface system
+- Shooting System and Reloading System (Data)- it transmits the commands to reload the balls.
+- Shooting System and User Interface System (Energy)- it receives energy from user interface system when it needs to shoot.
+- Shooting System is always in contact with all other subsystems
 
 ### Reloading System
 Reloading System| |User Interface System |Moving System| Shooting System| Storage System
@@ -106,3 +112,10 @@ Reloading System| |User Interface System |Moving System| Shooting System| Storag
 -|Data|1|0|1|1
 -|Energy|1|0|1|1
 -|Spatial|1|1|1|1
+
+- Reloading System and Shooting System (Material)- it reloads the balls into the shooting system
+- Reloading System and Storage System (Material)- it takes balls from the storage system
+- Reloading System and User Interface System (Data)- it receives signals from the user interface system as per the user commands
+- Reloading System and Shooting System (Data)- it loads the balls as per the signals received from the shooting system
+- Reloading System and Storage System (Data)- it send signals to the storage system and takes balls from it as per the need
+- Reloading System is always in physical contact with all other subsystems

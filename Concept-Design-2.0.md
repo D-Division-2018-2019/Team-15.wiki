@@ -52,3 +52,6 @@ Design No.| Objectives | Score Given | Justification
 -- | Ease of use|+ | It provides better traction and is easy to use
 -- |Stability |+ | The broad base of hind tracks provide proper stability and the vehicle becomes properly balanced
 -- | Durability |+ | The tracks are very durable and the parts can be replaced easily
+
+# Clustering of Sub-Systems
+![screenshot 13](https://user-images.githubusercontent.com/42487913/45557258-d2eb3f00-b85a-11e8-971f-9033e7d55ec9.png)

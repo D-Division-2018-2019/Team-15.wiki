@@ -46,7 +46,7 @@ Design No.| Objectives | Score Given | Justification
 -- | Wireless Connectivity |+ | It provides better connectivity and has a huge range
 -- | Ease of use|+ |It is easy to control and the shooting mechanism is also simple
 -- |Stability |++ |The tracks provide stability and it remains stable even while turning
--- | Durability |++ |The tracks are very durable and don't get damaged easily and pistons are also long-lasting
+-- | Durability |++ |The tracks are very durable and don't get damaged easily and paddles do not get damaged easily as compared to pistons and can be used for longer periods of time
 4.| Safety |+ |The hybrid system makes it safe to use and provides better traction
 -- | Wireless Connectivity |+ | It provides good connection and has connectivity over long ranges also
 -- | Ease of use|+ | It provides better traction and is easy to use

@@ -46,8 +46,7 @@ S.no | User action | Machine action
 
 
 # Morphological Table 📊 
-
-![screenshot 9](https://user-images.githubusercontent.com/42487913/45250523-749df800-b352-11e8-83f7-b646b20b65d8.png)
+![screenshot 20](https://user-images.githubusercontent.com/42487913/45582598-732f7b00-b8d0-11e8-99b9-2a91a0dbdaf7.png)
 
 ### Legend
 ![screenshot 10](https://user-images.githubusercontent.com/42487913/45250614-71a40700-b354-11e8-855f-44a31ff653ac.png)

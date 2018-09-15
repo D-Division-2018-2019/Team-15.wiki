@@ -63,7 +63,7 @@ S.no | User action | Machine action
 ![img_20180911_150633](https://user-images.githubusercontent.com/42487913/45352251-b12d5600-b5d5-11e8-86a0-ff3ad9fa40e7.jpg)
 
 ## Design 3
-![img_20180911_150625](https://user-images.githubusercontent.com/42487913/45352262-b8546400-b5d5-11e8-9569-23267266cb22.jpg)
+![screenshot 15](https://user-images.githubusercontent.com/42487913/45581581-630ea000-b8be-11e8-9550-2bdf50b52842.png)
 
 ## Design 4
 ![img_20180911_150617](https://user-images.githubusercontent.com/42487913/45352281-c4d8bc80-b5d5-11e8-94da-d8dd18d2d06b.jpg)

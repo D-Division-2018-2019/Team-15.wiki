@@ -1,1 +1,1 @@
-[sprint 1 flowchart.pdf](https://github.com/D-Division-2018-2019/Team-15/files/2619118/sprint.1.flowchart.pdf)
+![sprint 1 flowchart](https://user-images.githubusercontent.com/42578957/49423200-a8a38080-f7bc-11e8-86f0-f6601255845b.jpeg)
